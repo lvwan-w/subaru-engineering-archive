@@ -1,0 +1,347 @@
+[
+  {
+    "id": "subaru-history-us",
+    "title": "Subaru of America — History of Subaru",
+    "title_zh": "斯巴鲁美国官网：品牌历史",
+    "publisher": "Subaru of America",
+    "url": "https://www.subaru.com/about/history-of-subaru.html",
+    "type": "official_history",
+    "supports": [
+      "brand_timeline",
+      "Impreza introduction",
+      "Legacy introduction",
+      "WRC history overview"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-history-ca",
+    "title": "Subaru Canada — Our History",
+    "title_zh": "斯巴鲁加拿大官网：品牌历史",
+    "publisher": "Subaru Canada",
+    "url": "https://www.subaru.ca/WebPage.aspx?WebPageID=4783&WebSiteID=284",
+    "type": "official_history",
+    "supports": [
+      "1988 STI establishment",
+      "1989 Legacy",
+      "1992 Impreza",
+      "1995 WRC manufacturers title"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "boxer-50th",
+    "title": "50th Anniversary of Subaru Horizontally-Opposed Boxer Engine",
+    "title_zh": "斯巴鲁水平对置发动机诞生50周年公告",
+    "publisher": "Subaru Corporation",
+    "url": "https://www.subaru.co.jp/press/news-en/2016_05_10_2275/",
+    "type": "official_press_release",
+    "supports": [
+      "Boxer introduced on Subaru 1000 on 1966-05-14",
+      "Boxer layout engineering explanation"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "awd-types-ca",
+    "title": "Symmetrical AWD — Subaru Technology",
+    "title_zh": "斯巴鲁加拿大：Symmetrical AWD 技术说明",
+    "publisher": "Subaru Canada",
+    "url": "https://www.subaru.ca/WebPage.aspx?WebPageID=5964&WebSiteID=282",
+    "type": "official_technical_overview",
+    "supports": [
+      "Viscous coupling AWD",
+      "Active Torque Split AWD",
+      "VTD AWD",
+      "DCCD AWD"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "awd-dccd-2018",
+    "title": "2018 WRX STI — Sophisticated DCCD All-Wheel Drive",
+    "title_zh": "2018 WRX STI 原厂 DCCD 技术说明",
+    "publisher": "Subaru of America",
+    "url": "https://subarumedia.iconicweb.com/mediasite/attachments/2018_STI_release-FINAL1192018.pdf",
+    "type": "official_model_press_kit",
+    "supports": [
+      "2018 STI nominal 41:59 split",
+      "planetary center differential",
+      "electronically controlled DCCD",
+      "front helical LSD and rear Torsen LSD"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "wrx-2022-spec",
+    "title": "2022 WRX Specifications",
+    "title_zh": "2022 年款 WRX 原厂规格书",
+    "publisher": "Subaru of America",
+    "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_WRX_Specs-FINAL.pdf",
+    "type": "official_specification",
+    "supports": [
+      "2022 US WRX FA24 turbo engine specifications",
+      "271 hp and 258 lb-ft",
+      "2387 cc, 94 x 86 mm, 10.6:1",
+      "2022 US WRX 6MT and SPT transmission ratios",
+      "2022 US WRX manual AWD viscous 50:50 and SPT VTD 45:55 nominal distributions",
+      "2022 US WRX front/rear differential ratios"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "brz-2022-spec",
+    "title": "2022 BRZ Specifications and Brochure",
+    "title_zh": "2022 年款 BRZ 原厂规格书",
+    "publisher": "Subaru of America",
+    "url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/brz/2022_BRZ_Brochure_Final_02.pdf",
+    "type": "official_specification",
+    "supports": [
+      "2022 US BRZ 2.4L naturally aspirated engine",
+      "228 hp and 184 lb-ft",
+      "direct and port injection"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "outback-2025-spec",
+    "title": "2025 Outback Specifications",
+    "title_zh": "2025 年款 Outback 原厂规格书",
+    "publisher": "Subaru of America",
+    "url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2025/2025_Outback_Brochure_071524.pdf",
+    "type": "official_specification",
+    "supports": [
+      "2025 US Outback 2.5L NA and 2.4L turbo outputs"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "legacy-first-gen",
+    "title": "First-generation Legacy Sedan — BOXER 60th Anniversary Library",
+    "title_zh": "第一代 Legacy 车型资料",
+    "publisher": "Subaru Japan",
+    "url": "https://www.subaru.jp/campaign/boxer60th-anniversary/library/1st-legacy/",
+    "type": "official_model_archive",
+    "supports": [
+      "1989 Legacy GT EJ20 turbo 1994 cc",
+      "200 PS and 26.5 kg-m torque for Japanese-market listed grade",
+      "Active Torque Split AWD and E-4AT for listed grade"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-timeline-ca",
+    "title": "Subaru Timeline",
+    "title_zh": "斯巴鲁技术与车型时间轴",
+    "publisher": "Subaru Canada",
+    "url": "https://m.subaru.ca/WebPage.aspx?WebPageID=5237&WebSiteID=284",
+    "type": "official_timeline",
+    "supports": [
+      "1972 AWD Leone",
+      "1989 Legacy",
+      "1990 WRC",
+      "1992 Impreza",
+      "1993 first WRC win",
+      "1995 Outback"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "eyesight-official",
+    "title": "EyeSight Driver Assist Technology",
+    "title_zh": "EyeSight 驾驶辅助技术",
+    "publisher": "Subaru of America",
+    "url": "https://www.subaru.com/vehicle-info/eyesight.html",
+    "type": "official_technical_overview",
+    "supports": [
+      "stereo camera architecture and feature overview"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-techinfo",
+    "title": "Subaru Technical Information System",
+    "title_zh": "Subaru 原厂技术信息系统",
+    "publisher": "Subaru of America",
+    "url": "https://techinfo.subaru.com/",
+    "type": "official_service_information_portal",
+    "supports": [
+      "service manuals and repair information portal"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "fb-engine-2010",
+    "title": "FHI Develops a New-generation Subaru Boxer Engine",
+    "title_zh": "斯巴鲁新一代水平对置发动机开发公告（2010）",
+    "publisher": "Subaru Corporation",
+    "url": "https://www.subaru.co.jp/en/news/archives/press/2010/10_09_23e.html",
+    "type": "official_press_release",
+    "supports": [
+      "2010 third-generation Boxer engine renewal",
+      "new-generation 4-cylinder architecture overview"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-global-heritage",
+    "title": "Subaru Global — Heritage / Safety History",
+    "title_zh": "Subaru Global：品牌技术沿革",
+    "publisher": "Subaru Global",
+    "url": "https://subaru-global.fellowroom.jp/ourstory/heritage2.html",
+    "type": "official_heritage_history",
+    "supports": [
+      "1991 SVX-era VTD AWD reference",
+      "1989 Legacy and viscous-coupling center differential historical context"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "wrx-sti-2018-spec",
+    "title": "2018 Subaru WRX STI Specifications",
+    "title_zh": "2018 年款 Subaru WRX STI 原厂规格书",
+    "publisher": "Subaru of America",
+    "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2018_WRX_STI-Specs-FINAL15112017.pdf",
+    "type": "official_specification",
+    "supports": [
+      "2018 US WRX STI 2,457 cc engine dimensions and output",
+      "2018 US WRX STI 6-speed manual gear ratios and 3.900 final drive",
+      "2018 US WRX STI DCCD nominal 41:59 torque split",
+      "2018 US WRX STI reinforced die-cast aluminum semi-closed-deck block, integral cast-iron liners and five main bearings",
+      "2018 US WRX STI aluminum-alloy DOHC cylinder heads, four valves per cylinder and Dual AVCS",
+      "2018 US WRX STI aluminum intake manifold, sequential multi-port fuel injection and 91 AKI minimum fuel requirement"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-ej20-2000-spec",
+    "title": "Impreza WRX STI Version VI — Subaru official release (2000)",
+    "title_zh": "Impreza WRX STI Version VI 原厂公告（2000）",
+    "publisher": "Fuji Heavy Industries / Subaru",
+    "url": "https://www.subaru.co.jp/news/archives/00_10_12/10_31_1.html",
+    "type": "official_press_release",
+    "supports": [
+      "Japanese-market MY2001-era EJ20 turbo specification: 1,994 cc, 92.0 × 75.0 mm, compression ratio 8.0, 280 PS at 6,400 rpm, 373 Nm at 4,000 rpm",
+      "Selected STI AWD center differential and viscous/DCCD details in the same release",
+      "Selected EJ20 STI engine hardware changes: semi-closed-deck block, revised piston crown, strengthened connecting rods, AVCS and enlarged intercooler/intake",
+      "Specific JDM STI-era EJ20 turbo dimensions and output: 1,994 cc, 92.0 x 75.0 mm, 8.0:1, 280 PS and 373 Nm"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-s207-2015",
+    "title": "STI Releases S207 Limited-Edition WRX STI (2015)",
+    "title_zh": "STI S207 限量版 WRX STI 原厂公告（2015）",
+    "publisher": "Subaru Corporation",
+    "url": "https://www.subaru.co.jp/press/news-en/2015_10_28_1337/",
+    "type": "official_press_release",
+    "supports": [
+      "S207 is Subaru CBA-VAB",
+      "Japanese-market S207 EJ20 2.0L DOHC 16-valve dual AVCS twin-scroll turbo",
+      "S207 output 328 PS at 7,200 rpm and 431 Nm at 3,200–4,800 rpm",
+      "S207 transmission is 6MT",
+      "S207 exclusive twin-scroll ball-bearing turbocharger"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "sti-applied-model-catalog",
+    "title": "STI Parts Catalogue — Applied Model Search (VA)",
+    "title_zh": "STI 原厂配件目录：Applied Model 说明与查询",
+    "publisher": "STI",
+    "url": "https://www.sti.jp/parts/wrxsti_va/engine/",
+    "type": "official_parts_catalog",
+    "supports": [
+      "Applied Model is a Subaru-specific seven-character model classification used to distinguish model-year updates and grades",
+      "Example applied model VABA4EH",
+      "Parts fitment lookup by applied model"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "sti-groupn-applied-list",
+    "title": "STI Group N Homologation Parts List — Japan-market applied models",
+    "title_zh": "STI Group N 原厂认证零件目录及 JDM Applied Model",
+    "publisher": "STI",
+    "url": "https://www.sti.jp/en/competition/groupn/partslist.html",
+    "type": "official_homologation_catalog",
+    "supports": [
+      "Japan-market applied models GRBA5EH, GRBB5LH, GVBC4VH, VABA4FH",
+      "Scope explicitly limited to Japanese domestic models named in FIA authorized vehicle list"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "type-ra-applied-model-reference",
+    "title": "What model is my Impreza? — Applied Model reference tables",
+    "title_zh": "Impreza WRX Owners Club：GC8 Applied Model 对照资料",
+    "publisher": "Impreza WRX Owners Club (type-ra.com)",
+    "url": "https://www.type-ra.com/what-model-is-my-impreza/",
+    "type": "secondary_community_reference",
+    "supports": [
+      "Selected GC8 MY93/MY94/MY96/MY99/MY00 applied model, engine and gearbox code examples",
+      "Examples include GC8A48D / EJ20GDW1HD / TY752VB3AA and GC8F4ED / EJ207DW1PR / TY754VBAAA",
+      "Secondary reference only; verify with Subaru EPC and vehicle identification plate before service/interchange"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-2016-sti-service-manual",
+    "title": "2016 WRX / WRX STI Service Manual — Specifications",
+    "title_zh": "2016 WRX / WRX STI 原厂维修手册：变速箱规格",
+    "publisher": "Subaru (service manual copy hosted by JDMFSM)",
+    "url": "https://jdmfsm.info/Auto/Japan/Subaru/Impreza/2016/2016MY%20WRX%20and%20WRX%20STI%20Service%20Manual%20G1230BE_V12_Index.pdf#page=23",
+    "type": "factory_service_manual_copy",
+    "supports": [
+      "2016 WRX STI 6MT gear ratios 3.636 / 2.235 / 1.521 / 1.137 / 0.971 / 0.756 and reverse 3.545",
+      "Front final reduction 3.900, transfer reduction 1.103, rear final reduction 3.545 in listed specification",
+      "Specification page does not identify every transmission suffix; use full manual and VIN-specific parts catalogue"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "fia-gd-sti-recognition-3-21-006",
+    "title": "Subaru WRX STI GD — Group 3E Recognition Document 3-21-006",
+    "title_zh": "Subaru WRX STI GD：Group 3E 认证文件 3-21-006",
+    "publisher": "Motorsport Australia / FIA recognition document",
+    "url": "https://motorsport.org.au/wpblob0fe832abcb/wp-content/uploads/docs/default-source/sporting-technical/group-3e/3-21-006-subaru-wrx-sti-gd-recognition-form.pdf",
+    "type": "homologation_recognition_document",
+    "supports": [
+      "Specific GD WRX STI recognition document gear ratios and synchro indication for gears 1-6 and reverse",
+      "Specific recognized configuration transfer ratio 1.100 and bevel-gear center differential with viscous coupling",
+      "Specific recognized configuration front/rear hypoid final drive ratios 3.900 and 3.545",
+      "Does not identify a full TY transmission suffix or establish general production fitment"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "rallispec-transmission-chart-2025",
+    "title": "Updated Subaru Transmission Gear Chart (2025)",
+    "title_zh": "Rallispec Subaru 变速箱齿比与型号参考表（2025）",
+    "publisher": "Rallispec",
+    "url": "https://www.rallispec.com/blogs/tech-resources/updated-transmission-gear-chart",
+    "type": "secondary_technical_reference",
+    "supports": [
+      "Transmission identification label and serial-number distinction",
+      "TY code family and shaft-center-distance decoding overview",
+      "Secondary transmission gear chart reference; not an OEM interchange authorization"
+    ],
+    "accessed": "2026-12-22"
+  },
+  {
+    "id": "subaru-impreza-2004-manufacturer-specs",
+    "title": "2004 Subaru Impreza — Manufacturer-Submitted General Specifications",
+    "title_zh": "2004 Subaru Impreza 原厂提交的制造商综合规格表",
+    "publisher": "Fuji Heavy Industries Ltd. (manufacturer-submitted AIAM specification; hosted by CRBSCCA)",
+    "url": "https://www.crbscca.com/uploadedFiles/mvmaVTS/Subaru_Impreza_2004_121.PDF",
+    "type": "manufacturer_submitted_specification",
+    "supports": [
+      "2004 US-market Impreza powertrain code mapping: EJ251AW/AX, EJ205BW/BX and EJ257BW",
+      "For the 2004 EJ251/EJ205/EJ257 group: bore and stroke, compression ratio, block material and machined mass, cylinder-head material/mass and chamber volume",
+      "For the 2004 EJ251/EJ205/EJ257 group: connecting-rod material/mass and selected rod length, crankshaft material/mass",
+      "For the 2004 EJ251/EJ205/EJ257 group: intake/exhaust manifold and turbocharger supplier fields where stated",
+      "The source is model-year and US-market scoped; values must not be generalized to all EJ20/EJ25 variants"
+    ],
+    "accessed": "2026-12-22"
+  }
+]

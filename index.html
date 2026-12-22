@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1119">
+  <meta name="description" content="A bilingual, source-linked Subaru engineering archive covering vehicles, Boxer engines, transmissions, AWD systems, STI models, motorsport and technology.">
+  <title>Subaru Engineering Archive — V2.6</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Subaru Engineering Archive home">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy"><strong>SUBARU ENGINEERING ARCHIVE</strong><small id="brand-subtitle">工程技术档案 · VEHICLE & POWERTRAIN DATABASE</small></span>
+      </a>
+      <div class="header-actions">
+        <span class="version-pill">DATABASE V2.6</span>
+        <button id="languageToggle" class="language-toggle" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <button class="nav-btn active" data-view="overview" data-zh="总览" data-en="Overview">总览</button>
+      <button class="nav-btn" data-view="tools" data-zh="工程工具" data-en="Engineering Tools">工程工具</button>
+      <button class="nav-btn" data-view="vehicles" data-zh="车型数据库" data-en="Vehicles">车型数据库</button>
+      <button class="nav-btn" data-view="engines" data-zh="发动机数据库" data-en="Engines">发动机数据库</button>
+      <button class="nav-btn" data-view="transmissions" data-zh="变速箱" data-en="Transmissions">变速箱</button>
+      <button class="nav-btn" data-view="awd" data-zh="AWD 系统" data-en="AWD Systems">AWD 系统</button>
+      <button class="nav-btn" data-view="sti" data-zh="STI 特别车型" data-en="STI Models">STI 特别车型</button>
+      <button class="nav-btn" data-view="motorsport" data-zh="赛事历史" data-en="Motorsport">赛事历史</button>
+      <button class="nav-btn" data-view="technology" data-zh="核心技术" data-en="Technology">核心技术</button>
+      <button class="nav-btn" data-view="sources" data-zh="资料来源" data-en="Sources">资料来源</button>
+    </nav>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow" data-zh="品牌历史 · 动力总成 · 传动系统 · 工程技术" data-en="HERITAGE · POWERTRAIN · DRIVETRAIN · ENGINEERING">品牌历史 · 动力总成 · 传动系统 · 工程技术</div>
+        <h1 data-zh="理解 Subaru，不止于驾驶。" data-en="Understand Subaru. Beyond the Drive.">理解 Subaru，不止于驾驶。</h1>
+        <p data-zh="一个持续建设中的双语工程档案：从车身代码与 BOXER 发动机，到 AWD、STI 和赛事技术。每条关键数据尽可能关联来源、市场和适用年款。" data-en="A growing bilingual engineering archive—from body codes and BOXER engines to AWD, STI and motorsport. Key facts are linked to sources, markets and model years wherever possible.">一个持续建设中的双语工程档案：从车身代码与 BOXER 发动机，到 AWD、STI 和赛事技术。每条关键数据尽可能关联来源、市场和适用年款。</p>
+      </div>
+      <div class="hero-aside">
+        <div class="hero-stat"><strong id="totalRecords">—</strong><span data-zh="条档案记录" data-en="ARCHIVE RECORDS">条档案记录</span></div>
+        <div class="hero-stat"><strong id="sourceCount">—</strong><span data-zh="个资料来源" data-en="REFERENCES">个资料来源</span></div>
+        <div class="hero-note" data-zh="范围说明：全球车型基础覆盖；具体配置按市场和年款区分。未核实内容会明确标记。" data-en="Scope: global model coverage. Specifications are market- and year-specific. Unverified details are explicitly flagged.">范围说明：全球车型基础覆盖；具体配置按市场和年款区分。未核实内容会明确标记。</div>
+      </div>
+    </section>
+
+    <section class="search-panel" aria-label="Global search">
+      <div class="search-heading"><div><span class="eyebrow" data-zh="全站检索" data-en="ARCHIVE SEARCH">全站检索</span><h2 data-zh="你想查哪一项 Subaru 技术？" data-en="What Subaru topic are you looking for?">你想查哪一项 Subaru 技术？</h2></div><span class="search-hint" data-zh="支持车型 / 代号 / 发动机 / 变速箱 / AWD" data-en="Search models, codes, engines, transmissions and AWD">支持车型 / 代号 / 发动机 / 变速箱 / AWD</span></div>
+      <div class="search-control"><span class="search-icon">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="例如：GC8、EJ207、FA24F、DCCD、TY856" aria-label="Search archive"><button id="clearSearch" type="button" class="clear-btn" data-zh="清除" data-en="Clear">清除</button></div>
+      <div id="searchResults" class="search-results" hidden></div>
+    </section>
+
+    <section id="toolsView" class="view">
+      <div class="section-heading"><div><span class="eyebrow" data-zh="V2.6 · 工程工具" data-en="V2.6 · ENGINEERING TOOLS">V2.6 · 工程工具</span><h2 data-zh="配置解码、动力链与齿比分析" data-en="Configuration Decoder, Drivetrain & Ratio Analysis">配置解码、动力链与齿比分析</h2></div><p data-zh="以下是有来源范围的参考配置。车身系列代码只用于缩小检索范围，不代替完整 Applied Model、VIN 或原厂 EPC 查询。" data-en="These are source-scoped reference configurations. Body-series codes narrow the search; they do not replace the full applied model, VIN or factory EPC lookup.">以下是有来源范围的参考配置。车身系列代码只用于缩小检索范围，不代替完整 Applied Model、VIN 或原厂 EPC 查询。</p></div>
+      <div class="tool-grid">
+        <article class="tool-panel">
+          <div class="tool-kicker">01 / APPLIED MODEL LOOKUP</div><h3 data-zh="车型代码检索" data-en="Model Code Lookup">车型代码检索</h3><p data-zh="输入车身系列代码，选择市场与年款。结果只显示数据库中有记录的世代或配置，不猜测未知代码的发动机。" data-en="Enter a body-series code and select market/year. Results show only documented generations/configurations; unknown engine codes are never guessed.">输入车身系列代码，选择市场与年款。结果只显示数据库中有记录的世代或配置，不猜测未知代码的发动机。</p>
+          <label for="decoderCode" data-zh="车身系列 / 代码" data-en="Body series / code">车身系列 / 代码</label><input id="decoderCode" placeholder="例如：VB、VA、GC、GDB" autocomplete="off">
+          <div class="tool-controls"><div><label for="decoderMarket" data-zh="市场" data-en="Market">市场</label><select id="decoderMarket"><option value="all">全部 / All</option><option value="US">US</option><option value="Japan">Japan</option><option value="Europe">Europe</option><option value="Australia">Australia</option></select></div><div><label for="decoderYear" data-zh="年款" data-en="Model year">年款</label><input id="decoderYear" type="number" min="1966" max="2035" placeholder="2022"></div></div>
+          <button id="runDecoder" class="primary-btn" data-zh="查询配置" data-en="Find configuration">查询配置</button><div id="decoderResults" class="tool-results" aria-live="polite"><span class="muted">输入代码后查询 / Enter a code to search.</span></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">02 / POWERTRAIN TRACE</div><h3 data-zh="车型动力链" data-en="Vehicle Powertrain Trace">车型动力链</h3><p data-zh="选择一条已登记配置，查看发动机、变速箱与 AWD 的关联，并检查各自证据范围。" data-en="Choose a registered application to trace its engine, transmission and AWD system with evidence scope.">选择一条已登记配置，查看发动机、变速箱与 AWD 的关联，并检查各自证据范围。</p>
+          <label for="applicationSelect" data-zh="参考配置" data-en="Reference application">参考配置</label><select id="applicationSelect"></select><div id="applicationTrace" class="tool-results"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">03 / ENGINE COMPARATOR</div><h3 data-zh="发动机参数对比" data-en="Engine Comparator">发动机参数对比</h3><p data-zh="选择两款数据库中的发动机记录。只比较已录入字段，缺失项不会按家族经验补值。" data-en="Compare two engine records. Only stored fields are compared; missing values are not inferred from family-level knowledge.">选择两款数据库中的发动机记录。只比较已录入字段，缺失项不会按家族经验补值。</p>
+          <div class="tool-controls"><div><label for="engineA" data-zh="发动机 A" data-en="Engine A">发动机 A</label><select id="engineA"></select></div><div><label for="engineB" data-zh="发动机 B" data-en="Engine B">发动机 B</label><select id="engineB"></select></div></div><div id="engineComparison" class="tool-results"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">04 / TRANSMISSION RATIO LAB</div><h3 data-zh="变速箱齿比分析" data-en="Transmission Ratio Lab">变速箱齿比分析</h3><p data-zh="选择有原厂规格支持的市场/年款齿比表，查看各挡位齿比及乘以终传后的总传动比。CVT 手动模式速比会单独标注。" data-en="Select a factory-source-backed market/year ratio set to inspect gear ratios and overall ratios after final drive. CVT manual-mode steps are explicitly labeled.">选择有原厂规格支持的市场/年款齿比表，查看各挡位齿比及乘以终传后的总传动比。CVT 手动模式速比会单独标注。</p>
+          <label for="ratioSpecSelect" data-zh="规格配置" data-en="Specification set">规格配置</label><select id="ratioSpecSelect"></select><div id="ratioResults" class="tool-results" aria-live="polite"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">05 / APPLIED MODEL DATABASE</div><h3 data-zh="完整 Applied Model 样例库" data-en="Applied Model Reference">完整 Applied Model 样例库</h3><p data-zh="按完整七位 Applied Model 检索。区分原厂目录确认的代码与二手资料中的动力链示例；不把车身系列代码当作完整配置。" data-en="Search full seven-character applied models. Officially listed codes are separated from secondary powertrain examples; body-series codes are not treated as complete configurations.">按完整七位 Applied Model 检索。区分原厂目录确认的代码与二手资料中的动力链示例；不把车身系列代码当作完整配置。</p><label for="appliedSearch">Applied Model / GC8 / GRB / VAB</label><input id="appliedSearch" placeholder="例如：GC8F4ED、VABA4FH、EJ207"><div id="appliedResults" class="tool-results"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">06 / EJ VARIANT ENGINEERING</div><h3 data-zh="EJ 发动机子型号规格" data-en="EJ Variant Engineering">EJ 发动机子型号规格</h3><p data-zh="查看有来源支持的 EJ20 / EJ25 子型号规格。每条记录保留市场、年款和证据范围，避免把单一版本数据套用到整个家族。" data-en="Inspect sourced EJ20/EJ25 variant specifications with market, year and evidence scope retained.">查看有来源支持的 EJ20 / EJ25 子型号规格。每条记录保留市场、年款和证据范围，避免把单一版本数据套用到整个家族。</p><label for="variantSearch">Engine variant</label><input id="variantSearch" placeholder="例如：EJ207、S207、2018 US"><div id="variantResults" class="tool-results"></div>
+        </article>
+        <article class="tool-panel tool-panel-wide">
+          <div class="tool-kicker">07 / EJ HARDWARE COMPARISON MATRIX</div><h3 data-zh="EJ20 / EJ25 硬件差异矩阵" data-en="EJ20 / EJ25 Hardware Comparison Matrix">EJ20 / EJ25 硬件差异矩阵</h3><p data-zh="按市场、年款和具体发动机子型号比较缸体、缸盖、活塞、连杆、曲轴、气门机构、进排气与涡轮。空白代表引用来源未披露，不代表结构相同。" data-en="Compare block, heads, pistons, rods, crankshaft, valvetrain, intake/exhaust and turbo by market, year and exact engine variant. Blank means the cited source does not disclose the item—not that parts are identical.">按市场、年款和具体发动机子型号比较缸体、缸盖、活塞、连杆、曲轴、气门机构、进排气与涡轮。空白代表引用来源未披露，不代表结构相同。</p><div class="matrix-controls"><div><label for="engineMatrixA" data-zh="基准型号" data-en="Reference variant">基准型号</label><select id="engineMatrixA"></select></div><div><label for="engineMatrixB" data-zh="对比型号" data-en="Compare variant">对比型号</label><select id="engineMatrixB"></select></div></div><div id="engineMatrixResults" class="matrix-wrap"></div><div class="tool-note" data-zh="注意：2004 年 EJ251/EJ205/EJ257 为同一份北美制造商规格表中的同年款对比；其他记录来自各自独立的原厂公告/规格书，不能将未披露字段当作相同。" data-en="Note: 2004 EJ251/EJ205/EJ257 entries are compared within one US manufacturer specification. Other entries are separate factory releases/specifications; undisclosed fields must not be treated as identical.">注意：2004 年 EJ251/EJ205/EJ257 为同一份北美制造商规格表中的同年款对比；其他记录来自各自独立的原厂公告/规格书，不能将未披露字段当作相同。</div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">08 / TY GEARBOX IDENTIFIERS</div><h3 data-zh="TY 变速箱型号索引" data-en="TY Gearbox Identifier Index">TY 变速箱型号索引</h3><p data-zh="按 TY752、TY754、TY856 完整代码或家族检索。型号关联不等于零件互换；未确认的内部齿轮、差速器和传动比不会自动继承。" data-en="Search TY752, TY754 and TY856 identifiers. A code association is not proof of interchangeability; unverified internals, differentials and ratios are not inherited.">按 TY752、TY754、TY856 完整代码或家族检索。型号关联不等于零件互换；未确认的内部齿轮、差速器和传动比不会自动继承。</p><label for="gearboxSearch">Transmission code</label><input id="gearboxSearch" placeholder="例如：TY752、TY754、TY856"><div id="gearboxResults" class="tool-results"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">09 / TY GEARBOX INTERNALS</div><h3 data-zh="TY 变速箱内部结构档案" data-en="TY Gearbox Internal Architecture">TY 变速箱内部结构档案</h3><p data-zh="分开检索齿轮组、同步器证据、中央差速器/传递机构及前后终传。只有来源明确写出的字段才会显示；空白代表未确认。" data-en="Inspect gearsets, synchronizer evidence, center differential/transfer and front/rear final drives separately. Only source-backed fields are shown; blanks mean not established.">分开检索齿轮组、同步器证据、中央差速器/传递机构及前后终传。只有来源明确写出的字段才会显示；空白代表未确认。</p><label for="gearboxInternalsSearch">Transmission code / model / family</label><input id="gearboxInternalsSearch" placeholder="例如：TY856、GD STI、2016"><div id="gearboxInternalsResults" class="tool-results"></div>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-kicker">10 / AWD CONCEPT SIMULATOR</div><h3 data-zh="AWD 扭矩分配概念模拟" data-en="AWD Torque Distribution Concept">AWD 扭矩分配概念模拟</h3><p data-zh="用输入滑块观察前后轴扭矩份额的变化。此工具用于理解控制目标，不是 Subaru ECU 标定模型，也不模拟轮胎附着极限。" data-en="Use the slider to explore axle torque share. This illustrates control concepts; it is not a Subaru ECU calibration or a tire-traction simulation.">用输入滑块观察前后轴扭矩份额的变化。此工具用于理解控制目标，不是 Subaru ECU 标定模型，也不模拟轮胎附着极限。</p>
+          <label for="awdSelect" data-zh="四驱架构" data-en="AWD architecture">四驱架构</label><select id="awdSelect"></select><div class="split-display"><div><strong id="frontShare">50%</strong><span data-zh="前轴示意份额" data-en="Front axle illustration">前轴示意份额</span></div><div><strong id="rearShare">50%</strong><span data-zh="后轴示意份额" data-en="Rear axle illustration">后轴示意份额</span></div></div><input id="awdSlider" type="range" min="0" max="100" value="50"><div class="split-bar"><span id="frontBar"></span><span id="rearBar"></span></div><div id="awdExplanation" class="tool-results"></div>
+        </article>
+      </div>
+      <div class="callout"><strong data-zh="工程数据边界" data-en="Engineering data boundary">工程数据边界</strong><span data-zh="V2.6 的配置关联是有来源的样例集合，不代表已覆盖所有市场、年款和配置。正式维修、零件互换、标定或性能计算，必须以完整 Applied Model、VIN、变速箱铭牌及对应市场原厂维修资料为准。" data-en="V2.6 relationships are a source-scoped set of examples, not exhaustive market/year/trim coverage. For repair, interchange, calibration or performance calculations, use the full applied model, VIN, transmission ID and matching factory service information.">V2.6 的配置关联是有来源的样例集合，不代表已覆盖所有市场、年款和配置。正式维修、零件互换、标定或性能计算，必须以完整 Applied Model、VIN、变速箱铭牌及对应市场原厂维修资料为准。</span></div>
+    </section>
+
+    <section id="overviewView" class="view active">
+      <div class="section-heading"><div><span class="eyebrow" data-zh="档案索引" data-en="ARCHIVE INDEX">档案索引</span><h2 data-zh="探索 Subaru 工程体系" data-en="Explore Subaru Engineering">探索 Subaru 工程体系</h2></div><p data-zh="选择一个领域开始浏览。数据库持续扩充，记录均保留适用范围与核实状态。" data-en="Choose a domain to explore. The archive is continuously expanding, with applicability and verification status retained.">选择一个领域开始浏览。数据库持续扩充，记录均保留适用范围与核实状态。</p></div>
+      <div class="domain-grid">
+        <button class="domain-card" data-go="vehicles"><span class="domain-icon">▣</span><span class="domain-title" data-zh="车型与车身代码" data-en="Vehicles & Body Codes">车型与车身代码</span><span class="domain-desc" data-zh="Impreza、WRX、Legacy、Outback、Forester、BRZ 等" data-en="Impreza, WRX, Legacy, Outback, Forester, BRZ and more">Impreza、WRX、Legacy、Outback、Forester、BRZ 等</span><span class="domain-count" id="countVehicles">—</span></button>
+        <button class="domain-card" data-go="engines"><span class="domain-icon">◉</span><span class="domain-title" data-zh="BOXER 发动机" data-en="BOXER Engines">BOXER 发动机</span><span class="domain-desc" data-zh="EA、EJ、FA、FB、EZ、CB、EE 家族" data-en="EA, EJ, FA, FB, EZ, CB and EE families">EA、EJ、FA、FB、EZ、CB、EE 家族</span><span class="domain-count" id="countEngines">—</span></button>
+        <button class="domain-card" data-go="transmissions"><span class="domain-icon">⚙</span><span class="domain-title" data-zh="变速箱与传动" data-en="Transmissions">变速箱与传动</span><span class="domain-desc" data-zh="手动、自动、Lineartronic CVT、SPT" data-en="Manual, automatic, Lineartronic CVT and SPT">手动、自动、Lineartronic CVT、SPT</span><span class="domain-count" id="countTransmissions">—</span></button>
+        <button class="domain-card" data-go="awd"><span class="domain-icon">⇄</span><span class="domain-title" data-zh="Symmetrical AWD" data-en="Symmetrical AWD">Symmetrical AWD</span><span class="domain-desc" data-zh="Viscous、ATS、VTD、DCCD 与电动四驱" data-en="Viscous, ATS, VTD, DCCD and electric AWD">Viscous、ATS、VTD、DCCD 与电动四驱</span><span class="domain-count" id="countAwd">—</span></button>
+        <button class="domain-card" data-go="sti"><span class="domain-icon">★</span><span class="domain-title" data-zh="STI 特别车型" data-en="STI Special Models">STI 特别车型</span><span class="domain-desc" data-zh="22B、Type RA、Spec C、S 系列" data-en="22B, Type RA, Spec C and S-series">22B、Type RA、Spec C、S 系列</span><span class="domain-count" id="countSti">—</span></button>
+        <button class="domain-card" data-go="motorsport"><span class="domain-icon">旗</span><span class="domain-title" data-zh="Subaru Motorsport" data-en="Subaru Motorsport">Subaru Motorsport</span><span class="domain-desc" data-zh="WRC 参赛、Impreza WRC 与冠军年份" data-en="WRC programme, Impreza WRC and championship milestones">WRC 参赛、Impreza WRC 与冠军年份</span><span class="domain-count" id="countMotorsport">—</span></button>
+        <button class="domain-card" data-go="technology"><span class="domain-icon">⌬</span><span class="domain-title" data-zh="核心工程技术" data-en="Core Technologies">核心工程技术</span><span class="domain-desc" data-zh="BOXER、AVCS、DCCD、SGP、EyeSight、X-MODE" data-en="BOXER, AVCS, DCCD, SGP, EyeSight and X-MODE">BOXER、AVCS、DCCD、SGP、EyeSight、X-MODE</span><span class="domain-count" id="countTech">—</span></button>
+        <button class="domain-card" data-go="sources"><span class="domain-icon">↗</span><span class="domain-title" data-zh="原厂资料与来源" data-en="Factory References">原厂资料与来源</span><span class="domain-desc" data-zh="原厂历史、规格书、技术说明和维修资料入口" data-en="Factory history, specifications, technical notes and service portals">原厂历史、规格书、技术说明和维修资料入口</span><span class="domain-count" id="countSources">—</span></button>
+      </div>
+      <div class="callout"><strong data-zh="数据原则" data-en="Data policy">数据原则</strong><span data-zh="Subaru 的车型代码、发动机配置和 AWD 结构经常因市场、年款、变速箱而变化。本档案不将单一市场的参数泛化为全球规则；无法确认的条目会标注“待原厂资料核实”。" data-en="Subaru model codes, engine configurations and AWD layouts often vary by market, model year and transmission. This archive does not generalize one market's specification globally; unresolved entries are marked for factory-source verification.">Subaru 的车型代码、发动机配置和 AWD 结构经常因市场、年款、变速箱而变化。本档案不将单一市场的参数泛化为全球规则；无法确认的条目会标注“待原厂资料核实”。</span></div>
+      <div class="callout code-policy"><strong data-zh="车型代码重要说明" data-en="Important note on model codes">车型代码重要说明</strong><span data-zh="GC8、GDB、VAB 等常见代码可用于定位车型系列，但不能将“第三位字符=排量”作为全球通用规则。完整 Applied Model 与 VIN 必须结合市场、年款和原厂目录解读。V2.1 暂不对未知代码自动猜测发动机。" data-en="Codes such as GC8, GDB and VAB help identify model families, but 'third character = displacement' is not a universal rule. Full applied-model codes and VINs must be interpreted against market, model year and factory catalogues. V2.1 does not guess an engine for unknown codes.">GC8、GDB、VAB 等常见代码可用于定位车型系列，但不能将“第三位字符=排量”作为全球通用规则。完整 Applied Model 与 VIN 必须结合市场、年款和原厂目录解读。V2.1 暂不对未知代码自动猜测发动机。</span></div>
+    </section>
+
+    <section id="dataView" class="view">
+      <div class="section-heading"><div><span class="eyebrow" id="viewEyebrow">DATABASE</span><h2 id="viewTitle">数据库</h2></div><p id="viewDescription"></p></div>
+      <div class="toolbar"><input id="viewSearch" type="search" placeholder="在当前分类中搜索…"><select id="statusFilter" aria-label="Verification status"><option value="all">全部核实状态 / All statuses</option><option value="official">官方资料支持 / Officially supported</option><option value="review">待进一步核实 / Needs review</option></select><span id="viewCount" class="result-count"></span></div>
+      <div id="recordGrid" class="record-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>没有找到匹配记录。 / No matching records found.</div>
+    </section>
+
+    <section id="sourcesView" class="view">
+      <div class="section-heading"><div><span class="eyebrow">SOURCE REGISTER</span><h2 data-zh="资料来源与核实依据" data-en="Sources & Verification">资料来源与核实依据</h2></div><p data-zh="优先使用 Subaru 原厂历史、规格书、技术说明和维修资料。来源仅支持其明确列出的事实，不自动证明整条记录的所有字段。" data-en="Factory history, specifications, technical explanations and service information are prioritized. A source supports only the facts explicitly attributed to it—not automatically every field in a record.">优先使用 Subaru 原厂历史、规格书、技术说明和维修资料。来源仅支持其明确列出的事实，不自动证明整条记录的所有字段。</p></div>
+      <div id="sourceList" class="source-list"></div>
+    </section>
+
+    <footer class="site-footer"><span>SUBARU ENGINEERING ARCHIVE · V2.6.0</span><span data-zh="独立资料整理项目，非 Subaru Corporation 官方网站。商标及车型名称归其各自权利人所有。" data-en="Independent reference project; not affiliated with Subaru Corporation. Trademarks and model names belong to their respective owners.">独立资料整理项目，非 Subaru Corporation 官方网站。商标及车型名称归其各自权利人所有。</span></footer>
+  </main>
+
+  <dialog id="detailDialog" class="detail-dialog"><div class="dialog-top"><span id="dialogCategory" class="eyebrow"></span><button id="closeDialog" class="close-dialog" aria-label="Close">×</button></div><div id="dialogContent"></div></dialog>
+  <div id="loadError" class="load-error" hidden><strong>数据加载失败 / Data loading failed</strong><span>请通过 GitHub Pages 或本地 HTTP 服务器打开项目，不要直接双击 index.html。/ Serve this folder over HTTP; opening index.html as a file may block JSON fetch.</span></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

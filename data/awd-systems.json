@@ -1,0 +1,74 @@
+[
+  {
+    "id": "viscous-center",
+    "name": "Viscous-coupling Centre Differential AWD",
+    "name_zh": "粘性耦合中央差速器 AWD",
+    "nominal_split": "50:50 (documented system description)",
+    "mechanism": "Center differential with viscous-coupling limited-slip function",
+    "control": "Mechanical / passive coupling response",
+    "applications": "Selected manual-transmission Subaru AWD models; excludes STI in Subaru Canada's cited overview",
+    "engineering_note": "The 50:50 figure is a nominal description for the cited system, not a universal statement for every Subaru manual AWD drivetrain or every operating state.",
+    "source_ids": [
+      "awd-types-ca",
+      "awd-dccd-2018"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "active-torque-split",
+    "name": "Active Torque Split AWD",
+    "name_zh": "主动扭矩分配 AWD",
+    "nominal_split": "60:40 front:rear (system description; application-dependent)",
+    "mechanism": "Electronically controlled multi-plate transfer clutch",
+    "control": "Control unit adjusts clutch engagement using vehicle-state inputs; exact sensors and calibration vary",
+    "applications": "Many Lineartronic CVT Subaru models; exceptions and model-specific variants exist",
+    "engineering_note": "60:40 is a nominal operating description in Subaru Canada's overview, not a fixed mechanical ratio. The clutch can alter front/rear torque transfer according to conditions.",
+    "source_ids": [
+      "awd-types-ca"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "vtd",
+    "name": "Variable Torque Distribution AWD",
+    "name_zh": "可变扭矩分配 AWD（VTD）",
+    "nominal_split": "45:55 front:rear in normal conditions; may adjust toward 50:50",
+    "mechanism": "Planetary center differential with electronically controlled multi-plate clutch (application-specific details)",
+    "control": "Electronic control varies center differential limiting / torque distribution",
+    "applications": "Selected performance automatic / SPT Subaru applications; verify year and market",
+    "engineering_note": "The 45:55 value is not universal across all VTD generations. Subaru Canada describes the SPT-linked WRX application as 45:55 in normal conditions and up to 50:50 when needed.",
+    "source_ids": [
+      "awd-types-ca"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "dccd",
+    "name": "Driver Controlled Centre Differential AWD",
+    "name_zh": "驾驶员可控中央差速器 AWD（DCCD）",
+    "nominal_split": "41:59 front:rear (2018 STI nominal split before differential limiting)",
+    "mechanism": "Planetary-type center differential with electronically controlled LSD; earlier versions used different mechanical/electromagnetic arrangements",
+    "control": "Driver-selectable manual and automatic modes; sensor-based control varies by model year",
+    "applications": "Selected WRX STI models; system evolved over generations",
+    "engineering_note": "Do not treat 41:59 as a locked or invariant split. Subaru's 2018 release specifies a nominal planetary-gear split and notes the 2018 center differential is exclusively electronically controlled.",
+    "source_ids": [
+      "awd-dccd-2018",
+      "awd-types-ca"
+    ],
+    "verification_status": "officially_documented"
+  },
+  {
+    "id": "electric-awd",
+    "name": "Electric dual-motor AWD",
+    "name_zh": "双电机电动四驱",
+    "nominal_split": "No fixed mechanical front/rear split",
+    "mechanism": "Separate electric drive units / motors control axle torque electronically",
+    "control": "Power electronics and vehicle control software",
+    "applications": "Subaru global-market battery-electric models; model-specific architecture",
+    "engineering_note": "This is not the same mechanical drivetrain architecture as longitudinal Boxer + propeller shaft Symmetrical AWD. Treat each EV platform as a separate architecture.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "conceptual_overview_needs_model_sources"
+  }
+]

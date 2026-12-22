@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ej20-family-2000-jdm-sti",
+    "engine_family": "EJ20",
+    "variant_name": "EJ20 turbo — 2000 official STI specification",
+    "variant_name_zh": "EJ20 涡轮版 — 2000 年 STI 原厂规格",
+    "market": "Japan",
+    "model_year_scope": "2001-era release (published 2000)",
+    "displacement_cc": 1994,
+    "bore_mm": 92.0,
+    "stroke_mm": 75.0,
+    "compression_ratio": 8.0,
+    "architecture": "Horizontally opposed 4-cylinder, DOHC 16-valve, AVCS turbo",
+    "architecture_zh": "水平对置四缸、DOHC 16 气门、AVCS 涡轮增压",
+    "power_ps": 280,
+    "power_rpm": 6400,
+    "torque_nm": 373,
+    "torque_rpm": 4000,
+    "hardware_notes": "The official release describes a semi-closed-deck cylinder block, revised piston crown, strengthened connecting rods, larger intercooler/intake and AVCS. It does not identify this specification as a universal EJ207 hardware definition.",
+    "hardware_notes_zh": "原厂公告提及半闭式缸体、活塞顶形状调整、连杆强化、中冷器/进气系统加大及 AVCS。该规格不能被泛化为所有 EJ207 的统一硬件定义。",
+    "source_ids": [
+      "subaru-ej20-2000-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej20-s207-2015-jdm",
+    "engine_family": "EJ20",
+    "variant_name": "S207 EJ20 twin-scroll turbo",
+    "variant_name_zh": "S207 EJ20 双涡流涡轮版",
+    "market": "Japan",
+    "model_year_scope": "2015 S207",
+    "displacement_cc": 1994,
+    "bore_mm": null,
+    "stroke_mm": null,
+    "compression_ratio": null,
+    "architecture": "Horizontally opposed 4-cylinder, DOHC 16-valve, dual AVCS, twin-scroll turbo",
+    "architecture_zh": "水平对置四缸、DOHC 16 气门、双 AVCS、双涡流涡轮",
+    "power_ps": 328,
+    "power_rpm": 7200,
+    "torque_nm": 431,
+    "torque_rpm_range": "3200–4800",
+    "hardware_notes": "Subaru's S207 release identifies CBA-VAB and the EJ20 architecture/output. It does not publish bore, stroke, compression ratio or internal part numbers in the cited release.",
+    "hardware_notes_zh": "Subaru S207 公告确认 CBA-VAB、EJ20 结构及输出；引用公告未公布缸径、行程、压缩比和内部零件号。",
+    "source_ids": [
+      "subaru-s207-2015"
+    ],
+    "verification_status": "official_spec_limited",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej207-gc8-my99-community",
+    "engine_family": "EJ20",
+    "variant_name": "EJ207 — GC8 STI Version 5 example",
+    "variant_name_zh": "EJ207 — GC8 STI Version 5 示例",
+    "market": "Japan",
+    "model_year_scope": "MY99; selected GC8F applied models",
+    "displacement_cc": 1994,
+    "bore_mm": null,
+    "stroke_mm": null,
+    "compression_ratio": null,
+    "architecture": "Turbocharged flat-4; detailed hardware varies by suffix/version",
+    "architecture_zh": "涡轮增压水平对置四缸；具体硬件随完整后缀/版本变化",
+    "power_ps": 280,
+    "power_rpm": null,
+    "torque_nm": null,
+    "torque_rpm_range": null,
+    "hardware_notes": "Community reference table associates GC8F4ED with EJ207DW1PR and TY754VBAAA. This is a single applied-model example, not a universal EJ207 specification. Exact component differences require factory EPC/service data.",
+    "hardware_notes_zh": "车主社群对照表将 GC8F4ED 与 EJ207DW1PR、TY754VBAAA 关联。这里只作为单个 Applied Model 示例，不能视为所有 EJ207 的统一规格；具体零件差异需原厂 EPC/维修资料确认。",
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "verification_status": "secondary_reference",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej25-us-2018-sti-spec",
+    "engine_family": "EJ25",
+    "variant_name": "2018 US WRX STI EJ25 2.5L turbo specification",
+    "variant_name_zh": "2018 北美 WRX STI EJ25 2.5L 涡轮规格",
+    "market": "US",
+    "model_year_scope": "2018",
+    "displacement_cc": 2457,
+    "bore_mm": 99.6,
+    "stroke_mm": 79.0,
+    "compression_ratio": 8.2,
+    "architecture": "Horizontally opposed 4-cylinder DOHC turbo; exact applied engine suffix not printed in cited spec sheet",
+    "architecture_zh": "水平对置四缸 DOHC 涡轮；引用规格书未列完整 Applied Engine 后缀",
+    "power_ps": 309,
+    "power_rpm": 6000,
+    "torque_nm": 393,
+    "torque_rpm": 4000,
+    "hardware_notes": "The cited 2018 US factory spec lists 305 hp, 290 lb-ft, 2,457 cc, 99.6 × 79.0 mm and 8.2:1. 305 mechanical hp is approximately 309 PS; retain the original market unit in source-facing records.",
+    "hardware_notes_zh": "2018 北美原厂规格为 305 hp、290 lb-ft、2457 cc、99.6 × 79.0 mm、8.2:1。305 mechanical hp 约等于 309 PS；原始数据仍以原厂单位为准。",
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "interchange_status": "not_established"
+  }
+]

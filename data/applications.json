@@ -1,0 +1,59 @@
+[
+  {
+    "id": "wrx-vb-2022-us-6mt",
+    "model": "WRX",
+    "generation": "VB",
+    "body_code": "VB",
+    "market": "US",
+    "model_year": 2022,
+    "trim": "6-speed manual",
+    "engine_id": "FA24F-WRX-2022",
+    "transmission_id": "6mt-wrx-vb",
+    "awd_id": "viscous-center",
+    "engine_evidence": "Official 2022 US WRX specification",
+    "drivetrain_evidence": "2022 US WRX factory specification explicitly lists M/T viscous-coupling locking center differential with nominal 50:50 split.",
+    "source_ids": [
+      "wrx-2022-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "notes": "2022 US-market WRX 6MT reference configuration. Factory sheet lists a viscous-coupling locking center differential and nominal 50:50 split. This is not a VIN-level decoder; confirm the full applied model before service or interchange."
+  },
+  {
+    "id": "wrx-vb-2022-us-spt",
+    "model": "WRX",
+    "generation": "VB",
+    "body_code": "VB",
+    "market": "US",
+    "model_year": 2022,
+    "trim": "Subaru Performance Transmission (SPT)",
+    "engine_id": "FA24F-WRX-2022",
+    "transmission_id": "spt-wrx",
+    "awd_id": "vtd",
+    "engine_evidence": "Official 2022 US WRX specification",
+    "drivetrain_evidence": "2022 US WRX factory specification explicitly lists VTD planetary center differential and electronically controlled hydraulic transfer clutch, nominal 45:55.",
+    "source_ids": [
+      "wrx-2022-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "notes": "2022 US-market WRX SPT reference configuration. The factory sheet lists VTD with 45:55 nominal split. The 8 manual-mode steps are simulated ratios, not eight fixed mechanical gears."
+  },
+  {
+    "id": "sti-va-2018-us-6mt",
+    "model": "WRX STI",
+    "generation": "VA",
+    "body_code": "VA / VAB family",
+    "market": "US",
+    "model_year": 2018,
+    "trim": "WRX STI 6-speed manual",
+    "engine_id": "EJ25-2018-STI-US",
+    "transmission_id": "6mt-wrx-sti-2018-us",
+    "awd_id": "dccd",
+    "engine_evidence": "2018 US WRX STI factory specification lists 2.5L turbo BOXER / EJ25 with 2,457 cc and output details; exact applied engine code is not stated.",
+    "drivetrain_evidence": "2018 US factory specification lists DCCD AWD, planetary center differential and nominal 41:59 split.",
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "notes": "Factory-spec reference configuration for the 2018 US WRX STI. The 41:59 split is the nominal planetary center differential ratio, not a permanently fixed axle torque distribution. This entry does not establish a full Applied Model code or TY transmission suffix."
+  }
+]

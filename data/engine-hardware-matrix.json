@@ -1,0 +1,320 @@
+[
+  {
+    "id": "ej251aw-ax-2004-us-hardware",
+    "family": "EJ25",
+    "variant_name": "EJ251AW / EJ251AX",
+    "variant_name_zh": "EJ251AW / EJ251AX（自然吸气）",
+    "market": "US",
+    "model_year_scope": "2004",
+    "application": "Impreza 2.5L RS 5MT / 4AT",
+    "engine_code": "EJ251AW / EJ251AX",
+    "displacement_cc": 2457,
+    "source_ids": [
+      "subaru-impreza-2004-manufacturer-specs"
+    ],
+    "evidence_level": "manufacturer_submitted_model_year_specification",
+    "hardware": {
+      "geometry": {
+        "bore_mm": 99.5,
+        "stroke_mm": 79.0,
+        "compression_ratio": 10.0
+      },
+      "block": {
+        "material": "Aluminum alloy",
+        "machined_mass_kg": 23.03
+      },
+      "cylinder_head": {
+        "material": "Aluminum alloy",
+        "right_mass_kg": 8.15,
+        "left_mass_kg": 8.15,
+        "chamber_volume_cc": 50.0
+      },
+      "cylinder_liner": {
+        "material": "Cast iron"
+      },
+      "connecting_rods": {
+        "material": "SAE104LH",
+        "mass_kg_each": 0.629,
+        "length_mm": 131.7
+      },
+      "crankshaft": {
+        "material": "S48CLS",
+        "mass_kg": 9.4
+      },
+      "intake": {
+        "manifold_material": "Plastic",
+        "manifold_mass_kg": 2.6
+      },
+      "exhaust": {
+        "manifold_material": "Not applicable / not listed for naturally aspirated configuration"
+      },
+      "turbo": {
+        "manufacturer": "Not applicable"
+      },
+      "fuel": {
+        "delivery": "Fuel injection (FI)",
+        "minimum_octane_aki": 87
+      }
+    },
+    "notes": "The specification table groups the EJ251 manual/automatic variants in the same hardware column. The values are for the 2004 US-market specification only; no piston alloy, piston crown geometry, deck design, AVCS status or OEM part numbers are established by this source.",
+    "notes_zh": "规格表将 EJ251 手动/自动版本归在同一硬件列。数据仅适用于 2004 年北美规格；该来源未确认活塞合金/顶面几何、缸体 deck 结构、AVCS 状态或原厂零件号。",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej205bw-bx-2004-us-hardware",
+    "family": "EJ20",
+    "variant_name": "EJ205BW / EJ205BX",
+    "variant_name_zh": "EJ205BW / EJ205BX（涡轮增压）",
+    "market": "US",
+    "model_year_scope": "2004",
+    "application": "Impreza 2.0L WRX 5MT / 4AT",
+    "engine_code": "EJ205BW / EJ205BX",
+    "displacement_cc": 1994,
+    "source_ids": [
+      "subaru-impreza-2004-manufacturer-specs"
+    ],
+    "evidence_level": "manufacturer_submitted_model_year_specification",
+    "hardware": {
+      "geometry": {
+        "bore_mm": 92.0,
+        "stroke_mm": 75.0,
+        "compression_ratio": 8.0
+      },
+      "block": {
+        "material": "Aluminum alloy",
+        "machined_mass_kg": 23.88
+      },
+      "cylinder_head": {
+        "material": "Aluminum alloy",
+        "right_mass_kg": 7.92,
+        "left_mass_kg": 7.7,
+        "chamber_volume_cc": 49.5
+      },
+      "cylinder_liner": {
+        "material": "Cast iron"
+      },
+      "connecting_rods": {
+        "material": "SAE104LH",
+        "mass_kg_each": 0.614,
+        "length_mm": 130.5
+      },
+      "crankshaft": {
+        "material": "S48CLS",
+        "mass_kg": 9.3
+      },
+      "intake": {
+        "manifold_material": "Aluminum",
+        "manifold_mass_kg": 6.0
+      },
+      "exhaust": {
+        "manifold_material": "Steel",
+        "manifold_mass_kg": 10.1
+      },
+      "turbo": {
+        "manufacturer": "Mitsubishi Heavy Industries Ltd."
+      },
+      "fuel": {
+        "delivery": "Fuel injection (FI)",
+        "minimum_octane_aki": 91
+      }
+    },
+    "notes": "The specification table groups the EJ205 manual/automatic variants in the same hardware column. Turbo manufacturer is stated, but the exact turbo model is not established in this record. Piston alloy/crown, deck design, AVCS status and OEM part numbers are not established by this source.",
+    "notes_zh": "规格表将 EJ205 手动/自动版本归在同一硬件列。来源只列涡轮制造商，没有确认具体涡轮型号；活塞材料/顶面、缸体 deck 结构、AVCS 状态及原厂零件号均未由该来源确认。",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej257bw-2004-us-hardware",
+    "family": "EJ25",
+    "variant_name": "EJ257BW",
+    "variant_name_zh": "EJ257BW（STI 涡轮增压）",
+    "market": "US",
+    "model_year_scope": "2004",
+    "application": "Impreza 2.5L WRX STI 6MT",
+    "engine_code": "EJ257BW",
+    "displacement_cc": 2457,
+    "source_ids": [
+      "subaru-impreza-2004-manufacturer-specs"
+    ],
+    "evidence_level": "manufacturer_submitted_model_year_specification",
+    "hardware": {
+      "geometry": {
+        "bore_mm": 99.5,
+        "stroke_mm": 79.0,
+        "compression_ratio": 8.2
+      },
+      "block": {
+        "material": "Aluminum alloy",
+        "machined_mass_kg": 23.08
+      },
+      "cylinder_head": {
+        "material": "Aluminum alloy",
+        "right_mass_kg": 7.39,
+        "left_mass_kg": 7.26,
+        "chamber_volume_cc": 55.5
+      },
+      "cylinder_liner": {
+        "material": "Cast iron"
+      },
+      "connecting_rods": {
+        "material": "SAE104LH",
+        "mass_kg_each": 0.59
+      },
+      "crankshaft": {
+        "material": "S48CLS",
+        "mass_kg": 9.4
+      },
+      "intake": {
+        "manifold_material": "Aluminum",
+        "manifold_mass_kg": 5.9
+      },
+      "exhaust": {},
+      "turbo": {
+        "manufacturer": "Ishikawajima-Harima Heavy Industries Ltd."
+      },
+      "fuel": {
+        "delivery": "Fuel injection (FI)",
+        "minimum_octane_aki": 93
+      }
+    },
+    "notes": "The 2004 manufacturer specification identifies this as EJ257BW in the US-market 2.5L STI 6MT power team. Connecting-rod length and exhaust-manifold material/mass are not stated in the extracted specification row. Turbo model, piston material/crown, deck design, AVCS status and OEM part numbers are not established here.",
+    "notes_zh": "2004 年制造商规格表将该配置明确列为北美 2.5L STI 6MT 的 EJ257BW。连杆长度及排气歧管材料/质量在对应规格行中未列出；具体涡轮型号、活塞材料/顶面、deck 结构、AVCS 状态和原厂零件号均未在此确认。",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej20-sti-version6-2000-jdm-hardware",
+    "family": "EJ20",
+    "variant_name": "EJ20 turbo — STI Version VI era",
+    "variant_name_zh": "EJ20 涡轮版 — STI Version VI 时期",
+    "market": "Japan",
+    "model_year_scope": "2001-era release (published 2000)",
+    "application": "Impreza WRX STI Version VI",
+    "engine_code": "EJ20 (exact suffix not specified in cited release)",
+    "displacement_cc": 1994,
+    "source_ids": [
+      "subaru-ej20-2000-spec"
+    ],
+    "evidence_level": "official_press_release_limited_hardware_description",
+    "hardware": {
+      "geometry": {
+        "bore_mm": 92.0,
+        "stroke_mm": 75.0,
+        "compression_ratio": 8.0
+      },
+      "block": {
+        "deck_design": "Semi-closed deck"
+      },
+      "pistons": {
+        "crown_design": "Revised piston crown shape; exact geometry/material not stated"
+      },
+      "connecting_rods": {
+        "reinforcement": "Strengthened connecting rods; material and dimensions not stated"
+      },
+      "valvetrain": {
+        "avcs": "AVCS stated in the official release"
+      },
+      "intake": {
+        "description": "Larger intake system stated"
+      },
+      "intercooler": {
+        "description": "Larger intercooler stated"
+      }
+    },
+    "notes": "This official release describes selected improvements to the specific STI-era EJ20 turbo package. It does not provide exact piston/rod part numbers, material grades, dimensions or a universal EJ207 specification.",
+    "notes_zh": "该原厂公告描述的是特定 STI 时期 EJ20 涡轮动力总成的改进，包括半闭式缸体、活塞顶形状调整、连杆强化、AVCS及更大的进气/中冷器。未给出活塞/连杆零件号、材料牌号、尺寸，也不能泛化为所有 EJ207。",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "s207-ej20-2015-jdm-hardware",
+    "family": "EJ20",
+    "variant_name": "S207 EJ20 twin-scroll",
+    "variant_name_zh": "S207 EJ20 双涡流涡轮",
+    "market": "Japan",
+    "model_year_scope": "2015 S207",
+    "application": "WRX STI S207 (CBA-VAB)",
+    "engine_code": "EJ20 (exact suffix not specified in cited release)",
+    "displacement_cc": 1994,
+    "source_ids": [
+      "subaru-s207-2015"
+    ],
+    "evidence_level": "official_press_release_limited_hardware_description",
+    "hardware": {
+      "valvetrain": {
+        "architecture": "DOHC 16-valve",
+        "avcs": "Dual AVCS"
+      },
+      "turbo": {
+        "type": "Twin-scroll turbocharger",
+        "bearing_type": "Ball bearing"
+      },
+      "output": {
+        "power_ps": 328,
+        "power_rpm": 7200,
+        "torque_nm": 431,
+        "torque_rpm_range": "3200–4800"
+      }
+    },
+    "notes": "The official S207 release confirms the architecture and output listed here. It does not publish bore/stroke, compression ratio, block deck, piston/rod/crank materials or OEM component numbers in the cited release.",
+    "notes_zh": "STI 原厂 S207 公告确认上述结构和输出参数，但该公告未披露缸径/行程、压缩比、缸体 deck、活塞/连杆/曲轴材料或零件号。",
+    "interchange_status": "not_established"
+  },
+  {
+    "id": "ej25-wrx-sti-2018-us-hardware",
+    "family": "EJ25",
+    "variant_name": "2018 WRX STI 2.5L turbo",
+    "variant_name_zh": "2018 WRX STI 2.5L 涡轮版",
+    "market": "US",
+    "model_year_scope": "2018",
+    "application": "WRX STI",
+    "engine_code": "EJ25 family (exact suffix not published in cited spec)",
+    "displacement_cc": 2457,
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "evidence_level": "official_model_specification_limited_hardware_description",
+    "hardware": {
+      "geometry": {
+        "bore_mm": 99.6,
+        "stroke_mm": 79.0,
+        "compression_ratio": 8.2
+      },
+      "architecture": {
+        "cylinder_layout": "Horizontally opposed 4-cylinder",
+        "valvetrain": "DOHC turbo"
+      },
+      "output": {
+        "power_hp": 305,
+        "torque_lb_ft": 290
+      },
+      "block": {
+        "material": "Specially reinforced die-cast aluminum",
+        "deck_design": "Semi-closed deck",
+        "main_bearing_count": 5
+      },
+      "cylinder_liner": {
+        "material": "Integral cast iron liners"
+      },
+      "cylinder_head": {
+        "material": "Aluminum alloy"
+      },
+      "valvetrain": {
+        "architecture": "DOHC, 4 valves per cylinder",
+        "avcs": "Dual AVCS (intake and exhaust)",
+        "valves_per_cylinder": 4
+      },
+      "intake": {
+        "manifold_material": "Aluminum alloy"
+      },
+      "fuel": {
+        "delivery": "Sequential multi-port fuel injection (MFI)",
+        "minimum_octane_aki": 91
+      },
+      "turbo": {
+        "type": "Turbocharged / intercooled",
+        "max_boost_psi": 14.7
+      }
+    },
+    "notes": "The 2018 US factory specification identifies EJ25 displacement and geometry, specially reinforced die-cast aluminum semi-closed-deck block, integral cast-iron liners, five main bearings, aluminum-alloy DOHC heads, Dual AVCS, aluminum intake manifold and sequential MFI. It does not print the exact EJ25 suffix or internal component part numbers. Do not automatically label this record EJ257 or infer interchangeability with 2004 EJ257BW.",
+    "notes_zh": "2018 北美原厂规格书确认 EJ25 排量/几何参数，并明确列出强化压铸铝半闭式缸体、整体铸铁缸套、五道主轴承、铝合金 DOHC 缸盖、Dual AVCS、铝合金进气歧管和顺序多点喷射。它没有列出完整 EJ25 子型号或内部零件号；不可自动标记为 EJ257，也不能据此推断与 2004 EJ257BW 互换。",
+    "interchange_status": "not_established"
+  }
+]

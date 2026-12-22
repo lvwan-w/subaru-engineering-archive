@@ -1,0 +1,86 @@
+[
+  {
+    "id": "sti-22b",
+    "name": "Impreza 22B-STi Version",
+    "name_zh": "Impreza 22B-STi Version",
+    "year": "1998",
+    "base": "GC8-family Impreza",
+    "market": "Japan (limited production; export examples/markets vary)",
+    "engine": "EJ22-based turbocharged flat-four (specific 22B specification)",
+    "notes": "Homologation-inspired wide-body special edition associated with the 40th anniversary and rally-era Impreza. Exact production count, engine output and market allocation should be cited to model-specific primary material before publishing definitive figures.",
+    "source_ids": [
+      "subaru-history-ca"
+    ],
+    "verification_status": "historical_record_needs_primary_spec"
+  },
+  {
+    "id": "sti-type-ra",
+    "name": "WRX STI Type RA",
+    "name_zh": "WRX STI Type RA",
+    "year": "Multiple generations",
+    "base": "Impreza WRX STI",
+    "market": "Primarily Japan; name reused in selected markets/eras",
+    "engine": "Varies by generation",
+    "notes": "RA naming denotes a performance-oriented special specification across more than one era; it must not be treated as one single fixed specification.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "historical_record_needs_variant_sources"
+  },
+  {
+    "id": "sti-spec-c",
+    "name": "WRX STI Spec C",
+    "name_zh": "WRX STI Spec C",
+    "year": "Selected GD / GR eras",
+    "base": "Impreza WRX STI",
+    "market": "Japan",
+    "engine": "Generation-specific EJ turbo variants",
+    "notes": "Japan-market competition-oriented STI derivative; weight, body reinforcement, cooling and drivetrain details vary by version/year.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "historical_record_needs_variant_sources"
+  },
+  {
+    "id": "sti-s-series",
+    "name": "STI S-series",
+    "name_zh": "STI S 系列",
+    "year": "S201 onward; multiple releases",
+    "base": "WRX STI-based special models",
+    "market": "Primarily Japan; selected later releases elsewhere",
+    "engine": "Varies by S-series model",
+    "notes": "A family of limited/performance-focused STI complete cars, not one engine or one uniform package. Each S-number should become an individual record with its own factory brochure.",
+    "source_ids": [
+      "subaru-history-ca"
+    ],
+    "verification_status": "family_record_needs_individual_sources"
+  },
+  {
+    "id": "sti-s209",
+    "name": "WRX STI S209",
+    "name_zh": "WRX STI S209",
+    "year": "2020 model year",
+    "base": "VA WRX STI",
+    "market": "United States",
+    "engine": "EJ25 turbo family (model-specific calibration)",
+    "notes": "US-market STI special edition. Detailed output and hardware data should be imported from its official press kit before being treated as complete.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "historical_record_needs_primary_spec"
+  },
+  {
+    "id": "sti-s210",
+    "name": "WRX STI S210",
+    "name_zh": "WRX STI S210",
+    "year": "2025",
+    "base": "WRX STI Sport# / VB-related performance program; exact basis depends on Japan specification",
+    "market": "Japan",
+    "engine": "FA24-based turbo application (verify final production specification)",
+    "notes": "A modern STI complete-car project; this seed record is intentionally marked for primary-source verification before detailed specifications are published.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "needs_primary_source"
+  }
+]

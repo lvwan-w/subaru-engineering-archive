@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ty752vb3aa",
+    "code": "TY752VB3AA",
+    "family": "TY752",
+    "type": "5MT",
+    "market": "Japan",
+    "application_example": "GC8A48D MY93 WRX Sedan",
+    "engine_code": "EJ20GDW1HD",
+    "gear_ratio_data_id": null,
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "evidence_level": "secondary_reference",
+    "interchange_status": "not_established",
+    "notes": "Identifier is associated with one MY93 GC8 WRX row in a secondary reference table. No interchangeability claim."
+  },
+  {
+    "id": "ty752vb3ca",
+    "code": "TY752VB3CA",
+    "family": "TY752",
+    "type": "5MT",
+    "market": "Japan",
+    "application_example": "GC8B48D MY94 WRX STI Version",
+    "engine_code": "EJ20GDW2HD",
+    "gear_ratio_data_id": null,
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "evidence_level": "secondary_reference",
+    "interchange_status": "not_established",
+    "notes": "One MY94 GC8 STI Version example; verify exact production/applied model."
+  },
+  {
+    "id": "ty754vbaaa",
+    "code": "TY754VBAAA",
+    "family": "TY754",
+    "type": "5MT",
+    "market": "Japan",
+    "application_example": "GC8F4ED MY99 STI Version 5; GC8G4ED MY00 STI Version 6 examples",
+    "engine_code": "EJ207DW1PR / EJ207DW2PR (as separately listed)",
+    "gear_ratio_data_id": null,
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "evidence_level": "secondary_reference",
+    "interchange_status": "not_established",
+    "notes": "Reference table associates this code with selected MY99/MY00 examples. Similar code strings do not establish identical internals or interchangeability."
+  },
+  {
+    "id": "ty856-sti-2016-spec",
+    "code": "TY856 family (suffix not stated)",
+    "family": "TY856",
+    "type": "6MT",
+    "market": "US / service-manual specification",
+    "application_example": "2016 WRX STI 2.5L DOHC high-power turbo specification",
+    "engine_code": "EJ25 family; suffix not established by cited page",
+    "gear_ratio_data_id": "sti-2016-service-manual-ratios",
+    "source_ids": [
+      "subaru-2016-sti-service-manual"
+    ],
+    "evidence_level": "factory_service_specification",
+    "interchange_status": "not_established",
+    "notes": "The referenced service manual page provides ratios, transfer reduction and front/rear final reductions but does not establish a complete TY856 suffix or swap compatibility."
+  }
+]

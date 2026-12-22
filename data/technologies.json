@@ -1,0 +1,103 @@
+[
+  {
+    "id": "boxer-layout",
+    "name": "SUBARU BOXER engine",
+    "name_zh": "SUBARU BOXER 水平对置发动机",
+    "introduced": "1966-05-14",
+    "principle": "Horizontally opposed pistons face each other in a symmetrical layout. Opposing piston motion helps cancel inertia forces; the engine's low profile can contribute to a lower vehicle center of gravity.",
+    "principle_zh": "气缸水平相对布置，活塞相向运动。对置活塞的惯性力可相互抵消一部分，扁平结构也有利于降低发动机布置高度。实际整车重心仍取决于整车布局。",
+    "source_ids": [
+      "boxer-50th"
+    ],
+    "verification_status": "officially_documented"
+  },
+  {
+    "id": "symmetrical-awd",
+    "name": "Symmetrical AWD",
+    "name_zh": "Symmetrical AWD 对称式全时四驱布局",
+    "introduced": "1972 (Subaru Leone 4WD Estate Van)",
+    "principle": "A longitudinally mounted Boxer engine and drivetrain are arranged along the vehicle centerline. Subaru uses several different AWD torque-transfer architectures; the brand name does not imply one universal center differential.",
+    "principle_zh": "水平对置发动机纵置，并与传动系统沿车辆中心线布置。Subaru 不同车型采用多种 AWD 扭矩传递结构；Symmetrical AWD 并不代表所有车型都使用同一种中央差速器。",
+    "source_ids": [
+      "boxer-50th",
+      "subaru-timeline-ca",
+      "awd-types-ca"
+    ],
+    "verification_status": "officially_documented"
+  },
+  {
+    "id": "vtd-principle",
+    "name": "Variable Torque Distribution",
+    "name_zh": "VTD 可变扭矩分配",
+    "introduced": "1991 (SVX-era introduction in Subaru history material)",
+    "principle": "A center differential architecture with electronically controlled torque distribution/limiting. Exact gearset, clutch arrangement and nominal split depend on the specific generation and transmission.",
+    "principle_zh": "通过中央差速器及电子控制机构改变前后轴之间的扭矩传递/差速限制。齿轮组、离合器结构和标称分配比例取决于具体代际及变速箱。",
+    "source_ids": [
+      "subaru-global-heritage",
+      "awd-types-ca"
+    ],
+    "verification_status": "official_overview_needs_generation_detail"
+  },
+  {
+    "id": "dccd-principle",
+    "name": "Driver Controlled Centre Differential",
+    "name_zh": "DCCD 驾驶员可控中央差速器",
+    "introduced": "1990s STI era; system evolves by generation",
+    "principle": "The STI system uses a planetary-type center differential and controllable LSD function. A nominal 41:59 split is specified for the 2018 STI system before differential limiting; control hardware evolved over time.",
+    "principle_zh": "STI 的 DCCD 使用行星齿轮式中央差速器并具备可控限滑功能。2018 STI 原厂资料给出的 41:59 是中央差速器未施加限滑时的标称分配；不同代际的控制硬件存在演变。",
+    "source_ids": [
+      "awd-dccd-2018",
+      "awd-types-ca"
+    ],
+    "verification_status": "officially_documented"
+  },
+  {
+    "id": "avcs",
+    "name": "Active Valve Control System (AVCS)",
+    "name_zh": "AVCS 主动气门控制系统",
+    "introduced": "Introduced across selected Subaru engine applications; year/model dependent",
+    "principle": "Variable cam timing changes valve timing in response to operating conditions. Single or dual AVCS configurations differ by engine family and variant.",
+    "principle_zh": "通过改变凸轮轴相位，使气门正时随工况调整。单 AVCS、双 AVCS 及控制范围因发动机系列和子型号不同。",
+    "source_ids": [
+      "wrx-2022-spec",
+      "brz-2022-spec"
+    ],
+    "verification_status": "official_spec_mentions_davcs"
+  },
+  {
+    "id": "sgp",
+    "name": "SUBARU GLOBAL PLATFORM",
+    "name_zh": "SUBARU GLOBAL PLATFORM（SGP）",
+    "introduced": "2016 (Impreza launch era)",
+    "principle": "A modular vehicle platform strategy designed to improve body rigidity, safety performance, driving dynamics and refinement. Model-specific construction and specifications vary.",
+    "principle_zh": "模块化整车平台策略，目标包括提升车身刚度、安全性能、操控和 NVH 表现。具体结构与参数必须按车型、年款确认。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "overview_needs_platform_primary_source"
+  },
+  {
+    "id": "eyesight",
+    "name": "EyeSight Driver Assist Technology",
+    "name_zh": "EyeSight 驾驶辅助技术",
+    "introduced": "Model- and market-dependent; launch history requires a dedicated historical source",
+    "principle": "Stereo-camera-based driver assistance system. Current feature availability and camera configuration vary by model, market and model year.",
+    "principle_zh": "基于双目摄像头的驾驶辅助系统。功能、摄像头配置及传感器组合会随车型、市场和年款变化。",
+    "source_ids": [
+      "eyesight-official"
+    ],
+    "verification_status": "official_current_overview"
+  },
+  {
+    "id": "x-mode",
+    "name": "X-MODE",
+    "name_zh": "X-MODE 脱困/低附着路面控制",
+    "introduced": "Model-specific; verify first-application year by market",
+    "principle": "Coordinates engine output, transmission ratio, AWD engagement and vehicle-dynamics control for low-traction conditions. It is a vehicle control mode, not a separate AWD mechanical architecture.",
+    "principle_zh": "协调发动机输出、变速比、AWD 接合及车身稳定控制，以改善低附着路面行驶。X-MODE 是整车控制模式，不是独立的机械四驱结构。",
+    "source_ids": [
+      "outback-2025-spec"
+    ],
+    "verification_status": "official_specification_overview"
+  }
+]

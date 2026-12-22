@@ -1,0 +1,236 @@
+{
+  "title": "Subaru Engineering Archive data model",
+  "title_zh": "Subaru Engineering Archive 数据模型",
+  "version": "2.6.0",
+  "description": "V2.6 adds a market/year-scoped EJ20/EJ25 hardware comparison matrix with component-level source provenance and explicit unknown/interchange boundaries.",
+  "entities": {
+    "vehicles": {
+      "file": "vehicles.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "model",
+        "model_zh",
+        "generation",
+        "years_display",
+        "body_codes",
+        "markets",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "engines": {
+      "file": "engines.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "family",
+        "variant",
+        "cylinder_layout",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "transmissions": {
+      "file": "transmissions.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "family",
+        "code",
+        "type",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "awd_systems": {
+      "file": "awd-systems.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "name",
+        "name_zh",
+        "mechanism",
+        "applications",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "sti_models": {
+      "file": "sti-models.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "name",
+        "name_zh",
+        "year",
+        "base",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "motorsport": {
+      "file": "motorsport.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "year",
+        "series",
+        "title",
+        "title_zh",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "technologies": {
+      "file": "technologies.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "name",
+        "name_zh",
+        "principle",
+        "principle_zh",
+        "source_ids",
+        "verification_status"
+      ]
+    },
+    "sources": {
+      "file": "sources.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "url",
+        "type",
+        "supports"
+      ]
+    },
+    "applications": {
+      "file": "applications.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "model",
+        "market",
+        "model_year",
+        "engine_id",
+        "transmission_id",
+        "awd_id",
+        "source_ids",
+        "verification_status"
+      ],
+      "description": "Curated, market/year-scoped vehicle powertrain configurations; not VIN-level decoding."
+    },
+    "transmission_specs": {
+      "file": "transmission-specs.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "transmission_id",
+        "model",
+        "market",
+        "model_year",
+        "ratio_type",
+        "ratios",
+        "source_ids",
+        "verification_status"
+      ],
+      "description": "Market/year/trim-specific transmission ratio sets; CVT manual-mode ratios are explicitly distinguished from fixed mechanical gears."
+    },
+    "engine_variants": {
+      "file": "engine-variants.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "engine_family",
+        "variant_name",
+        "market",
+        "source_ids",
+        "verification_status"
+      ],
+      "description": "Variant-level engineering specifications; not a universal specification for the whole engine family."
+    },
+    "applied_models": {
+      "file": "applied-models.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "applied_model",
+        "series",
+        "market",
+        "model_year",
+        "evidence_level",
+        "source_ids"
+      ],
+      "description": "Selected market/year-scoped applied-model examples. Some official records establish model-code existence only; engine and gearbox fields may intentionally be null."
+    },
+    "gearbox_codes": {
+      "file": "gearbox-codes.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "code",
+        "family",
+        "type",
+        "market",
+        "evidence_level",
+        "interchange_status",
+        "source_ids"
+      ],
+      "description": "Transmission identifier references. Code association is not proof of interchangeability."
+    },
+    "gearbox_internals": {
+      "file": "gearbox-internals.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "record_type",
+        "family",
+        "gearset",
+        "transfer",
+        "final_drive",
+        "differentials",
+        "source_ids",
+        "evidence_level",
+        "interchange_status"
+      ],
+      "description": "Evidence-scoped gearbox internal structure records. Missing fields are intentionally unknown; homologation/service-manual records do not imply universal family fitment or parts interchangeability."
+    },
+    "engine_hardware_matrix": {
+      "file": "engine-hardware-matrix.json",
+      "primary_key": "id",
+      "required": [
+        "id",
+        "family",
+        "variant_name",
+        "market",
+        "model_year_scope",
+        "application",
+        "engine_code",
+        "source_ids",
+        "evidence_level",
+        "hardware",
+        "interchange_status"
+      ],
+      "description": "Component-level hardware facts for selected EJ variants. Every record is market/year/application scoped; missing fields are unknown, not inferred. Similar family names do not establish part interchangeability."
+    }
+  },
+  "verification_status_values": [
+    "officially_documented",
+    "official_spec_limited",
+    "official_system_overview",
+    "official_timeline",
+    "family_reference",
+    "secondary_reference",
+    "market_limited",
+    "needs_primary_source",
+    "historical_record_needs_primary_spec",
+    "historical_record_needs_variant_sources",
+    "family_record_needs_individual_sources",
+    "conceptual_overview_needs_model_sources",
+    "official_model_code_only",
+    "official_factory_service_specification"
+  ]
+}

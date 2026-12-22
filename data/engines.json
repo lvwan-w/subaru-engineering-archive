@@ -1,0 +1,411 @@
+[
+  {
+    "id": "EA52",
+    "family": "EA",
+    "variant": "EA52",
+    "displacement_cc": null,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Carburetor",
+    "production_period": "1966 onward (historical application)",
+    "applications": "Subaru 1000",
+    "markets": "Japan",
+    "summary": "Subaru 官方确认 BOXER 发动机于 1966-05-14 随 Subaru 1000 推出；本条只记录该历史事实，不在此处填入未由关联来源支持的精确排量。",
+    "source_ids": [
+      "boxer-50th"
+    ],
+    "verification_status": "officially_documented"
+  },
+  {
+    "id": "EA-series",
+    "family": "EA",
+    "variant": "EA family (selected variants)",
+    "displacement_cc": null,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated / selected turbo variants",
+    "fuel_system": "Carburetor / fuel injection; variant-dependent",
+    "production_period": "1966–1989 era (broad family period)",
+    "applications": "Leone, early Subaru passenger cars",
+    "markets": "Global / market-dependent",
+    "summary": "EA 是早期水平对置四缸家族总称，不能用单一排量、喷射方式或功率概括全部子型号。",
+    "source_ids": [
+      "boxer-50th",
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ18",
+    "family": "EJ",
+    "variant": "EJ18",
+    "displacement_cc": 1820,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Multi-point fuel injection; variant-dependent",
+    "production_period": "1990s applications",
+    "applications": "Selected Impreza / Legacy variants",
+    "markets": "Market-dependent",
+    "summary": "1.8L EJ 系列代表；具体 SOHC/DOHC、输出和车型应用按年款确认。",
+    "source_ids": [
+      "legacy-first-gen"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ20",
+    "family": "EJ",
+    "variant": "EJ20 family",
+    "displacement_cc": 1994,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated / turbocharged",
+    "fuel_system": "Multi-point fuel injection; variant-dependent",
+    "production_period": "1989 onward; variant end dates differ",
+    "applications": "Legacy, Impreza WRX/STI and selected models",
+    "markets": "Japan / export markets",
+    "summary": "EJ20 是 2.0L EJ 家族统称，涵盖大量结构和标定不同的子型号；不能把 EJ20G、EJ205、EJ207 视为完全相同发动机。",
+    "source_ids": [
+      "legacy-first-gen",
+      "subaru-history-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ20G",
+    "family": "EJ",
+    "variant": "EJ20G",
+    "displacement_cc": 1994,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "1990s applications",
+    "applications": "Early Impreza WRX / Legacy RS variants",
+    "markets": "Primarily Japan / selected markets",
+    "summary": "早期涡轮 EJ20 子型号。详细涡轮、活塞、压缩比、ECU 与功率需按完整型号及年款核对。",
+    "source_ids": [
+      "subaru-history-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ205",
+    "family": "EJ",
+    "variant": "EJ205",
+    "displacement_cc": 1994,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "1990s–2000s applications; market-dependent",
+    "applications": "Selected WRX models",
+    "markets": "Japan / North America / other markets",
+    "summary": "2.0L 涡轮 EJ20 子型号；不同市场存在明显硬件与标定差异。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ207",
+    "family": "EJ",
+    "variant": "EJ207",
+    "displacement_cc": 1994,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "1990s–2010s applications; variant-dependent",
+    "applications": "Selected JDM Impreza WRX STI",
+    "markets": "Primarily Japan",
+    "summary": "JDM STI 常见高性能 EJ20 子型号；各版本 AVCS、涡轮、压缩比和内部零件并不统一。",
+    "source_ids": [
+      "subaru-history-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ25-family",
+    "family": "EJ",
+    "variant": "EJ25 family",
+    "displacement_cc": 2457,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated / turbocharged",
+    "fuel_system": "Multi-point fuel injection; variant-dependent",
+    "production_period": "1990s–2021 (variant-dependent)",
+    "applications": "Legacy, Forester, Outback, WRX STI and others",
+    "markets": "North America / Japan / other markets",
+    "summary": "2.5L EJ 家族统称，包含 EJ25D、EJ251、EJ253、EJ255、EJ257 等不同版本；不能统一赋予同一功率或结构。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ255",
+    "family": "EJ",
+    "variant": "EJ255",
+    "displacement_cc": 2457,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "2000s–2010s applications",
+    "applications": "Selected WRX, Legacy GT, Forester XT",
+    "markets": "Market-dependent",
+    "summary": "2.5L 涡轮 EJ 子型号；不同车型的涡轮、活塞、ECU 标定和输出不同。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EJ257",
+    "family": "EJ",
+    "variant": "EJ257",
+    "displacement_cc": 2457,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "2000s–2021 applications; market-dependent",
+    "applications": "Selected North American WRX STI",
+    "markets": "Primarily North America",
+    "summary": "北美 STI 常见 2.5L 涡轮 EJ 子型号；不同年款输出和硬件细节应按原厂规格书确认。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "FB20",
+    "family": "FB",
+    "variant": "FB20",
+    "displacement_cc": 1995,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Port injection or direct injection; variant-dependent",
+    "production_period": "2010s–present applications; market-dependent",
+    "applications": "Impreza, XV/Crosstrek, selected models",
+    "markets": "Market-dependent",
+    "summary": "FB 系列 2.0L 自然吸气代表；存在不同喷射系统和市场版本。",
+    "source_ids": [
+      "fb-engine-2010"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "FB25",
+    "family": "FB",
+    "variant": "FB25",
+    "displacement_cc": 2498,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Port injection or direct injection; variant-dependent",
+    "production_period": "2010s–present applications; market-dependent",
+    "applications": "Forester, Legacy, Outback",
+    "markets": "Market-dependent",
+    "summary": "FB 系列 2.5L 自然吸气代表；FB25 不同代际与喷射系统不能混为一个规格。",
+    "source_ids": [
+      "fb-engine-2010",
+      "boxer-50th"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "FA20D",
+    "family": "FA",
+    "variant": "FA20D / FA20 (BRZ application)",
+    "displacement_cc": 1998,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Direct + port injection",
+    "production_period": "2012–2021 (BRZ first generation)",
+    "applications": "BRZ / Toyota 86 / Scion FR-S",
+    "markets": "Global",
+    "summary": "第一代 BRZ 自然吸气 2.0L BOXER；具体输出因市场和年款而异。",
+    "source_ids": [
+      "brz-2022-spec"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "FA20DIT",
+    "family": "FA",
+    "variant": "FA20DIT / FA20F",
+    "displacement_cc": 1998,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Direct injection",
+    "production_period": "2014–2021 applications; market-dependent",
+    "applications": "Selected WRX / Forester XT / Levorg variants",
+    "markets": "Market-dependent",
+    "summary": "2.0L 直喷涡轮 FA 系列应用；FA20DIT、FA20F 命名和配置需结合市场及具体车型资料，不宜简单视作全球统一型号。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "FA24D",
+    "family": "FA",
+    "variant": "FA24D (2022 US BRZ specification)",
+    "displacement_cc": null,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Direct + port injection",
+    "production_period": "2022 model year documented",
+    "applications": "2022 US-market BRZ",
+    "markets": "North America",
+    "summary": "2022 北美 BRZ 原厂资料确认 2.4L 自然吸气 BOXER、228 hp @ 7000 rpm、184 lb-ft @ 3700 rpm，以及直喷+歧管喷射。原厂宣传册不在本条引用页中直接列出 FA24D 代码，因此代码命名需结合维修资料复核。",
+    "source_ids": [
+      "brz-2022-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "power_hp": 228,
+    "power_rpm": 7000,
+    "torque_lb_ft": 184,
+    "torque_rpm": 3700,
+    "spec_market": "US",
+    "spec_model_year": "2022",
+    "spec_note": "Official brochure describes a 2.4L DOHC BOXER; FA24D code designation is widely used but should be checked against market-specific service data."
+  },
+  {
+    "id": "FA24F-WRX-2022",
+    "family": "FA",
+    "variant": "FA24 turbo (2022 US WRX application)",
+    "displacement_cc": 2387,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Direct injection",
+    "production_period": "2022 model year documented",
+    "applications": "2022 US-market WRX",
+    "markets": "North America",
+    "summary": "2022 北美 WRX 原厂规格：2387 cc、94 × 86 mm、压缩比 10.6:1、271 hp @ 5600 rpm、258 lb-ft @ 2000–5200 rpm。",
+    "source_ids": [
+      "wrx-2022-spec"
+    ],
+    "verification_status": "officially_documented",
+    "bore_mm": 94,
+    "stroke_mm": 86,
+    "compression_ratio": "10.6:1",
+    "power_hp": 271,
+    "power_rpm": 5600,
+    "torque_lb_ft": 258,
+    "torque_rpm_range": "2000–5200",
+    "spec_market": "US",
+    "spec_model_year": "2022"
+  },
+  {
+    "id": "FA24F-OUTBACK-2025",
+    "family": "FA",
+    "variant": "FA24 turbo (2025 US Outback XT application)",
+    "displacement_cc": null,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Direct injection",
+    "production_period": "2025 model year documented",
+    "applications": "2025 US-market Outback XT / Legacy XT (market-specific)",
+    "markets": "North America",
+    "summary": "2025 北美 Outback XT 原厂规格：2.4L 涡轮 BOXER，260 hp @ 5600 rpm、277 lb-ft @ 2000–4800 rpm。与 WRX 的 2.4L 涡轮应用输出不同。",
+    "source_ids": [
+      "outback-2025-spec"
+    ],
+    "verification_status": "officially_documented",
+    "power_hp": 260,
+    "power_rpm": 5600,
+    "torque_lb_ft": 277,
+    "torque_rpm_range": "2000–4800",
+    "spec_market": "US",
+    "spec_model_year": "2025"
+  },
+  {
+    "id": "EZ30",
+    "family": "EZ",
+    "variant": "EZ30 family",
+    "displacement_cc": 2999,
+    "cylinder_layout": "Flat-6",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Multi-point fuel injection; variant-dependent",
+    "production_period": "2000s–2010s applications",
+    "applications": "Legacy, Outback, Tribeca selected versions",
+    "markets": "Market-dependent",
+    "summary": "3.0L 水平对置六缸家族，包含多个代际和结构版本；不能将 EZ30D 与 EZ30R 的全部参数合并。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "EZ36",
+    "family": "EZ",
+    "variant": "EZ36D",
+    "displacement_cc": 3630,
+    "cylinder_layout": "Flat-6",
+    "aspiration": "Naturally aspirated",
+    "fuel_system": "Multi-point fuel injection",
+    "production_period": "2000s–2010s applications",
+    "applications": "Outback 3.6R, Tribeca selected versions",
+    "markets": "Market-dependent",
+    "summary": "3.6L 水平对置六缸；输出因市场和年款不同。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "CB18",
+    "family": "CB",
+    "variant": "CB18",
+    "displacement_cc": 1795,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Direct injection",
+    "production_period": "2020s applications",
+    "applications": "Selected Japan-market models including Levorg",
+    "markets": "Japan",
+    "summary": "新一代小排量涡轮 BOXER 家族成员；本档案暂不填入未逐项核实的输出、压缩比和具体应用年款。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "needs_primary_source"
+  },
+  {
+    "id": "EE20",
+    "family": "EE",
+    "variant": "EE20",
+    "displacement_cc": 1998,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbo diesel",
+    "fuel_system": "Common-rail direct injection",
+    "production_period": "2000s–2010s applications",
+    "applications": "Selected Legacy, Outback, Forester and Impreza diesel markets",
+    "markets": "Europe / selected markets",
+    "summary": "Subaru 水平对置柴油发动机家族；市场范围有限，详细版本数据待原厂资料补全。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "needs_primary_source"
+  },
+  {
+    "id": "EJ25-2018-STI-US",
+    "family": "EJ",
+    "variant": "2.5L turbo BOXER (2018 US WRX STI specification)",
+    "displacement_cc": 2457,
+    "cylinder_layout": "Flat-4",
+    "aspiration": "Turbocharged",
+    "fuel_system": "Sequential multi-port fuel injection",
+    "production_period": "2018 model year specification",
+    "applications": "2018 US-market WRX STI",
+    "markets": "US",
+    "summary": "2018 US WRX STI factory specification: 2,457 cc; 99.6 × 79.0 mm; 8.2:1; 305 hp @ 6,000 rpm; 290 lb-ft @ 4,000 rpm. Factory spec sheet identifies the engine as a 2.5L BOXER turbo / EJ25; this record deliberately does not assert an EJ257 applied code.",
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "verification_status": "official_spec_limited",
+    "bore_mm": 99.6,
+    "stroke_mm": 79.0,
+    "compression_ratio": "8.2:1",
+    "power_hp": 305,
+    "power_rpm": 6000,
+    "torque_lb_ft": 290,
+    "torque_rpm": "4000",
+    "spec_market": "US",
+    "spec_model_year": "2018",
+    "spec_note": "Factory source confirms engine specification and EJ25 family designation; exact applied engine code is not stated in the cited specification sheet."
+  }
+]

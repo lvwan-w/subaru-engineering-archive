@@ -1,0 +1,37 @@
+{
+  "id": "model-code-interpretation-policy",
+  "title": "Subaru model-code interpretation policy",
+  "title_zh": "Subaru 车型代码解读规则",
+  "rules": [
+    {
+      "id": "body-series",
+      "term": "Body-series code",
+      "term_zh": "车身系列代码",
+      "description": "Short identifiers such as GC, GF, GD, GG, VA or VB are commonly used to identify a body/model series. They do not, by themselves, establish every engine, trim, transmission or market specification.",
+      "description_zh": "GC、GF、GD、GG、VA、VB 等短代码通常用于识别车身/车型系列，但单独一个代码不能确定所有发动机、配置、变速箱或市场规格。"
+    },
+    {
+      "id": "applied-model",
+      "term": "Applied model code",
+      "term_zh": "Applied Model 完整应用型号",
+      "description": "A complete Subaru applied model identifier must be interpreted using the relevant market, production period and factory parts/service information. Do not infer a global engine displacement from one character position.",
+      "description_zh": "完整 Subaru Applied Model 必须结合市场、生产时期及原厂零件/维修资料解读。不能根据某一字符位置推断全球通用的发动机排量。"
+    },
+    {
+      "id": "vin",
+      "term": "VIN",
+      "term_zh": "车辆识别代号 VIN",
+      "description": "VIN structure and the meaning of individual positions depend on jurisdiction, model year and manufacturer coding rules. Never apply one market/year decoding chart universally.",
+      "description_zh": "VIN 结构及各字符含义取决于销售地区、年款和制造商编码规则。不能把某一市场/年款的解码表套用于所有 Subaru。"
+    },
+    {
+      "id": "third-character",
+      "term": "Third-character displacement shortcut",
+      "term_zh": "第三位字符排量速查表",
+      "description": "No global third-character-to-displacement mapping is asserted in this archive. A character may have meaning only within a specific model-code family and period; unknown complete codes should return 'not verified' rather than a guessed engine.",
+      "description_zh": "本档案不提供全球通用的“第三位字符=排量”映射。某个字符只有在特定型号体系和时期内才可能有意义；无法匹配的完整代码应显示“未核实”，而不是猜测发动机。"
+    }
+  ],
+  "verification_status": "policy_statement",
+  "next_step": "Build a market- and year-specific applied-model lookup table from factory catalogues before enabling automatic decoding."
+}

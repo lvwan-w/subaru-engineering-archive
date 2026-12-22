@@ -1,0 +1,972 @@
+[
+  {
+    "id": "impreza-g1",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "1st generation",
+    "years_display": "1992–2000/01",
+    "body_codes": [
+      "GC",
+      "GF",
+      "GM"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon",
+      "Coupe"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GC/GF/GM 是常见车身系列简称；具体年款边界和应用型号随市场不同。",
+    "source_ids": [
+      "subaru-history-us",
+      "subaru-history-ca"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "impreza-g2",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "2nd generation",
+    "years_display": "2000–2007",
+    "body_codes": [
+      "GD",
+      "GG"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GD 通常指轿车车身系列，GG 通常指旅行车；WRX/STI 的完整应用型号还包含后缀。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "impreza-g3",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "3rd generation",
+    "years_display": "2007–2014",
+    "body_codes": [
+      "GE",
+      "GH",
+      "GR",
+      "GV"
+    ],
+    "body_types": [
+      "Sedan",
+      "Hatchback"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GE/GH 常见于窄体车型；GR/GV 常用于宽体性能车型的车身系列称呼。请按具体市场/版本核对。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "impreza-g4",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "4th generation",
+    "years_display": "2011–2016",
+    "body_codes": [
+      "GJ",
+      "GP"
+    ],
+    "body_types": [
+      "Sedan",
+      "Hatchback"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GJ 为轿车、GP 为五门掀背的常见车身代码。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "impreza-g5",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "5th generation",
+    "years_display": "2016–2023",
+    "body_codes": [
+      "GK",
+      "GT"
+    ],
+    "body_types": [
+      "Sedan",
+      "Hatchback"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GK 为轿车、GT 为五门掀背的常见车身代码；部分市场仅销售其中一种车身。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "impreza-g6",
+    "model": "Impreza",
+    "model_zh": "翼豹",
+    "generation": "6th generation",
+    "years_display": "2023–present",
+    "body_codes": [
+      "GU"
+    ],
+    "body_types": [
+      "Hatchback"
+    ],
+    "markets": [
+      "Japan",
+      "North America"
+    ],
+    "summary": "第六代在北美以五门掀背形式推出；配置与动力总成因市场而异。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "wrx-gc",
+    "model": "Impreza WRX / STI",
+    "model_zh": "翼豹 WRX / STI",
+    "generation": "GC era",
+    "years_display": "1992–2000",
+    "body_codes": [
+      "GC8"
+    ],
+    "body_types": [
+      "Sedan",
+      "Coupe (related GC family)"
+    ],
+    "markets": [
+      "Japan",
+      "Selected export markets"
+    ],
+    "summary": "GC8 是经典 WRX/STI 车型常见的应用/车身识别代码之一，不等于所有 GC 系列车型。发动机和差速器配置随版本变化。",
+    "source_ids": [
+      "subaru-history-ca",
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "wrx-gd",
+    "model": "Impreza WRX / STI",
+    "model_zh": "翼豹 WRX / STI",
+    "generation": "GD/GG era",
+    "years_display": "2000–2007",
+    "body_codes": [
+      "GDA",
+      "GDB",
+      "GGA",
+      "GGB"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GDA/GDB 等后缀与具体市场、年款和配置相关；不能简单将所有 GDB 以外车型视为非性能版。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "wrx-grgv",
+    "model": "Impreza WRX / STI",
+    "model_zh": "翼豹 WRX / STI",
+    "generation": "GR/GV era",
+    "years_display": "2007–2014",
+    "body_codes": [
+      "GRB",
+      "GRF",
+      "GVB",
+      "GVF"
+    ],
+    "body_types": [
+      "Hatchback",
+      "Sedan"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GR/GV 常分别对应掀背/轿车车身系列；B/F 等后缀需结合市场和车型版本解读。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "wrx-va",
+    "model": "WRX / WRX STI",
+    "model_zh": "WRX / WRX STI",
+    "generation": "VA generation",
+    "years_display": "2014–2021",
+    "body_codes": [
+      "VA",
+      "VAB",
+      "VAG"
+    ],
+    "body_types": [
+      "Sedan"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "VA 是世代/车身系列常见称呼；VAB、VAG 是具体应用代码体系中的常见标识，市场定义并非全球统一。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "wrx-vb",
+    "model": "WRX",
+    "model_zh": "WRX",
+    "generation": "VB generation",
+    "years_display": "2021–present (market-dependent)",
+    "body_codes": [
+      "VB"
+    ],
+    "body_types": [
+      "Sedan"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Australia",
+      "Other"
+    ],
+    "summary": "第五代 WRX。北美 2022 年款起采用 FA24 2.4L 涡轮；不同市场动力和变速箱规格须分别记录。",
+    "source_ids": [
+      "wrx-2022-spec",
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g1",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "1st generation",
+    "years_display": "1989–1994",
+    "body_codes": [
+      "BC",
+      "BF"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "第一代 Legacy；1989 年日本市场 GT 规格可查到 EJ20 涡轮及 E-4AT/AWD 资料。",
+    "source_ids": [
+      "legacy-first-gen",
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g2",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "2nd generation",
+    "years_display": "1993–1998",
+    "body_codes": [
+      "BD",
+      "BG"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码：BD 轿车、BG 旅行车。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g3",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "3rd generation",
+    "years_display": "1998–2003",
+    "body_codes": [
+      "BE",
+      "BH"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码：BE 轿车、BH 旅行车。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g4",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "4th generation",
+    "years_display": "2003–2009",
+    "body_codes": [
+      "BL",
+      "BP"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码：BL 轿车、BP 旅行车。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g5",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "5th generation",
+    "years_display": "2009–2014",
+    "body_codes": [
+      "BM",
+      "BR"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码：BM 轿车、BR 旅行车/跨界旅行车。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g6",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "6th generation",
+    "years_display": "2014–2019",
+    "body_codes": [
+      "BN",
+      "BS"
+    ],
+    "body_types": [
+      "Sedan",
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "常见车身系列代码：BN 轿车、BS 旅行车/Outback 衍生车身。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "legacy-g7",
+    "model": "Legacy",
+    "model_zh": "力狮",
+    "generation": "7th generation (North America)",
+    "years_display": "2020–2025 model years",
+    "body_codes": [
+      "BW"
+    ],
+    "body_types": [
+      "Sedan"
+    ],
+    "markets": [
+      "North America"
+    ],
+    "summary": "BW 常用于北美第七代 Legacy Sedan。不要将其泛化为所有市场 Legacy 车身代码。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "market_limited",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g1",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "1st generation",
+    "years_display": "1995–1999",
+    "body_codes": [
+      "BG (Legacy-derived)"
+    ],
+    "body_types": [
+      "Wagon / crossover wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "第一代 Outback 源自 Legacy Wagon；BG 是相关 Legacy 车身系列代码，不应理解为独立的全球统一 Outback 专属代码。",
+    "source_ids": [
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g2",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "2nd generation",
+    "years_display": "1999–2003",
+    "body_codes": [
+      "BH (Legacy-derived)"
+    ],
+    "body_types": [
+      "Wagon / crossover wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "与同期 Legacy Wagon 车身系列关联。",
+    "source_ids": [
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g3",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "3rd generation",
+    "years_display": "2003–2009",
+    "body_codes": [
+      "BP (Legacy-derived)"
+    ],
+    "body_types": [
+      "Wagon / crossover wagon"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "与同期 Legacy Wagon 车身系列关联。",
+    "source_ids": [
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g4",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "4th generation",
+    "years_display": "2009–2014",
+    "body_codes": [
+      "BR"
+    ],
+    "body_types": [
+      "Wagon / crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "BR 是该代常见车身系列标识。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g5",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "5th generation",
+    "years_display": "2014–2019",
+    "body_codes": [
+      "BS"
+    ],
+    "body_types": [
+      "Wagon / crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "BS 是该代常见车身系列标识。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "outback-g6",
+    "model": "Outback",
+    "model_zh": "傲虎",
+    "generation": "6th generation",
+    "years_display": "2019–2025 (market-dependent)",
+    "body_codes": [
+      "BT"
+    ],
+    "body_types": [
+      "Wagon / crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Australia",
+      "Other"
+    ],
+    "summary": "BT 是该代常见车身系列标识；具体年款结束时间随市场而异。",
+    "source_ids": [
+      "subaru-history-us",
+      "outback-2025-spec"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g1",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "1st generation",
+    "years_display": "1997–2002",
+    "body_codes": [
+      "SF"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码 SF；车型动力因市场而异。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g2",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "2nd generation",
+    "years_display": "2002–2008",
+    "body_codes": [
+      "SG"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码 SG；含不同自然吸气和涡轮版本。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g3",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "3rd generation",
+    "years_display": "2008–2013",
+    "body_codes": [
+      "SH"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码 SH。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g4",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "4th generation",
+    "years_display": "2012–2018",
+    "body_codes": [
+      "SJ"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码 SJ。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g5",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "5th generation",
+    "years_display": "2018–2024/25 (market-dependent)",
+    "body_codes": [
+      "SK"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "常见车身系列代码 SK；换代年款因市场而异。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "forester-g6",
+    "model": "Forester",
+    "model_zh": "森林人",
+    "generation": "6th generation",
+    "years_display": "2024/25–present (market-dependent)",
+    "body_codes": [
+      "SL"
+    ],
+    "body_types": [
+      "SUV"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "第六代车型；上市年款和动力配置因市场而异。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "market_limited",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "crosstrek-g1",
+    "model": "Crosstrek / XV",
+    "model_zh": "Crosstrek / XV",
+    "generation": "1st generation",
+    "years_display": "2012–2017",
+    "body_codes": [
+      "GP"
+    ],
+    "body_types": [
+      "Crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "在部分市场以 XV 名称销售；GP 为常见车身系列代码。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "crosstrek-g2",
+    "model": "Crosstrek / XV",
+    "model_zh": "Crosstrek / XV",
+    "generation": "2nd generation",
+    "years_display": "2017–2023",
+    "body_codes": [
+      "GT"
+    ],
+    "body_types": [
+      "Crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "GT 为常见车身系列代码。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "crosstrek-g3",
+    "model": "Crosstrek",
+    "model_zh": "Crosstrek",
+    "generation": "3rd generation",
+    "years_display": "2023–present",
+    "body_codes": [
+      "GU"
+    ],
+    "body_types": [
+      "Crossover"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "GU 为常见车身系列代码；不同市场动力系统不同。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "brz-g1",
+    "model": "BRZ",
+    "model_zh": "BRZ",
+    "generation": "1st generation",
+    "years_display": "2012–2021",
+    "body_codes": [
+      "ZC6"
+    ],
+    "body_types": [
+      "Coupe"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Europe",
+      "Other"
+    ],
+    "summary": "前置发动机、后轮驱动双门跑车；与 Toyota 86/Scion FR-S 属共同开发车型。",
+    "source_ids": [
+      "brz-2022-spec"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "brz-g2",
+    "model": "BRZ",
+    "model_zh": "BRZ",
+    "generation": "2nd generation",
+    "years_display": "2021–present",
+    "body_codes": [
+      "ZD8"
+    ],
+    "body_types": [
+      "Coupe"
+    ],
+    "markets": [
+      "Japan",
+      "North America",
+      "Other"
+    ],
+    "summary": "北美 2022 年款采用 2.4L 自然吸气 BOXER，228 hp / 184 lb-ft；BRZ 是后轮驱动，不属于 Subaru AWD 车型。",
+    "source_ids": [
+      "brz-2022-spec"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "ascent-g1",
+    "model": "Ascent",
+    "model_zh": "Ascent",
+    "generation": "1st generation",
+    "years_display": "2018–present (North America)",
+    "body_codes": [
+      "WM"
+    ],
+    "body_types": [
+      "3-row SUV"
+    ],
+    "markets": [
+      "North America"
+    ],
+    "summary": "北美市场三排 SUV；车型及动力资料以北美年款为准。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "levorg-g1",
+    "model": "Levorg",
+    "model_zh": "Levorg",
+    "generation": "1st generation",
+    "years_display": "2014–2020",
+    "body_codes": [
+      "VM"
+    ],
+    "body_types": [
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "Europe",
+      "Australia"
+    ],
+    "summary": "日本市场为主的运动旅行车；代码和动力规格需按市场区分。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  },
+  {
+    "id": "levorg-g2",
+    "model": "Levorg",
+    "model_zh": "Levorg",
+    "generation": "2nd generation",
+    "years_display": "2020–present",
+    "body_codes": [
+      "VN"
+    ],
+    "body_types": [
+      "Wagon"
+    ],
+    "markets": [
+      "Japan",
+      "Australia"
+    ],
+    "summary": "第二代 Levorg；部分市场配置差异显著。",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_reference",
+    "evidence_scope": "Linked official history sources support the model/generation chronology where stated. Body-series codes are common industry/enthusiast identifiers and still require market-specific Subaru parts catalogue or service-data confirmation; they are not a universal VIN decoder."
+  }
+]

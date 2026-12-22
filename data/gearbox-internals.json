@@ -1,0 +1,165 @@
+[
+  {
+    "id": "gd-sti-recognition-6mt-321006",
+    "record_type": "homologated_configuration",
+    "transmission_code": null,
+    "family": "6MT (exact TY suffix not stated)",
+    "model": "WRX STI GD",
+    "market": "Recognition document scope; market not stated as a universal production range",
+    "model_year_scope": null,
+    "gearset": {
+      "type": "6-speed manual gear train; gear-mesh construction not specified in the recognition form",
+      "ratios": [
+        {
+          "gear": "1",
+          "ratio": 3.636,
+          "tooth_count": "40/11",
+          "synchro": true
+        },
+        {
+          "gear": "2",
+          "ratio": 2.375,
+          "tooth_count": "38/16",
+          "synchro": true
+        },
+        {
+          "gear": "3",
+          "ratio": 1.761,
+          "tooth_count": "37/21",
+          "synchro": true
+        },
+        {
+          "gear": "4",
+          "ratio": 1.346,
+          "tooth_count": "35/26",
+          "synchro": true
+        },
+        {
+          "gear": "5",
+          "ratio": 1.062,
+          "tooth_count": "34/32",
+          "synchro": true
+        },
+        {
+          "gear": "6",
+          "ratio": 0.842,
+          "tooth_count": "32/38",
+          "synchro": true
+        },
+        {
+          "gear": "R",
+          "ratio": 3.545,
+          "tooth_count": "(26/12) × (40/26)",
+          "synchro": true
+        }
+      ],
+      "synchro_scope_note": "Recognition table marks synchro for each listed forward gear and reverse; synchronizer design/material/cone count are not specified."
+    },
+    "transfer": {
+      "ratio": 1.1,
+      "center_differential_type": "Bevel gear with viscous coupling",
+      "control_system": "N/A in recognition form"
+    },
+    "final_drive": {
+      "front": {
+        "type": "Hypoid",
+        "ratio": 3.9
+      },
+      "rear": {
+        "type": "Hypoid",
+        "ratio": 3.545
+      }
+    },
+    "differentials": {
+      "front_differential_type": null,
+      "rear_differential_type": null,
+      "center_differential_type": "Bevel gear with viscous coupling"
+    },
+    "known_unknowns": [
+      "Full TY transmission suffix not provided",
+      "Individual synchronizer construction and gear material not provided",
+      "Front and rear differential limited-slip type not stated",
+      "Do not infer this specification for every GD STI or every TY856"
+    ],
+    "source_ids": [
+      "fia-gd-sti-recognition-3-21-006"
+    ],
+    "evidence_level": "homologation_documented_specific_configuration",
+    "interchange_status": "not_established",
+    "notes": "Specific Group 3E recognition record only. The document identifies Fuji 6MT architecture and the listed ratios but does not provide a TY code. It is not a universal production-car specification or parts interchange record."
+  },
+  {
+    "id": "sti-2016-service-manual-6mt",
+    "record_type": "service_manual_specification",
+    "transmission_code": null,
+    "family": "TY856 family (suffix not established)",
+    "model": "WRX STI",
+    "market": "US service-manual specification",
+    "model_year_scope": "2016 service manual",
+    "gearset": {
+      "type": "fixed-gear 6MT",
+      "ratios": [
+        {
+          "gear": "1",
+          "ratio": 3.636
+        },
+        {
+          "gear": "2",
+          "ratio": 2.235
+        },
+        {
+          "gear": "3",
+          "ratio": 1.521
+        },
+        {
+          "gear": "4",
+          "ratio": 1.137
+        },
+        {
+          "gear": "5",
+          "ratio": 0.971
+        },
+        {
+          "gear": "6",
+          "ratio": 0.756
+        },
+        {
+          "gear": "R",
+          "ratio": 3.545
+        }
+      ],
+      "synchro_scope_note": null
+    },
+    "transfer": {
+      "ratio": 1.103,
+      "center_differential_type": null,
+      "control_system": null
+    },
+    "final_drive": {
+      "front": {
+        "type": null,
+        "ratio": 3.9
+      },
+      "rear": {
+        "type": null,
+        "ratio": 3.545
+      }
+    },
+    "differentials": {
+      "front_differential_type": null,
+      "rear_differential_type": null,
+      "center_differential_type": null
+    },
+    "known_unknowns": [
+      "The referenced specification page does not state the full TY suffix",
+      "The page does not identify gear tooth counts or synchronizer construction",
+      "Differential types and internal center differential construction are not established by this specification page"
+    ],
+    "source_ids": [
+      "subaru-2016-sti-service-manual"
+    ],
+    "evidence_level": "factory_service_manual_specification_copy",
+    "interchange_status": "not_established",
+    "notes": "Keep front final reduction, transfer reduction and rear final reduction as separate stages. This record does not assert that 2016 and 2018 gearboxes are identical, even though their listed ratios match."
+  }
+]

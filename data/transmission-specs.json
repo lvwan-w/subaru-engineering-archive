@@ -1,0 +1,203 @@
+[
+  {
+    "id": "wrx-2022-us-6mt-ratios",
+    "transmission_id": "6mt-wrx-vb",
+    "model": "WRX",
+    "market": "US",
+    "model_year": 2022,
+    "trim": "6-speed manual",
+    "ratio_type": "fixed_gears",
+    "ratios": [
+      {
+        "gear": "1",
+        "ratio": 3.455
+      },
+      {
+        "gear": "2",
+        "ratio": 1.947
+      },
+      {
+        "gear": "3",
+        "ratio": 1.367
+      },
+      {
+        "gear": "4",
+        "ratio": 1.029
+      },
+      {
+        "gear": "5",
+        "ratio": 0.825
+      },
+      {
+        "gear": "6",
+        "ratio": 0.667
+      },
+      {
+        "gear": "R",
+        "ratio": 3.636
+      }
+    ],
+    "final_drive": 4.111,
+    "transfer_reduction": null,
+    "nominal_awd_split": "50:50",
+    "awd_id": "viscous-center",
+    "notes": "US-market 2022 WRX factory specification. Gear ratios and 4.111 front/rear differential ratio are listed in the official specification. This is a market/year-specific set.",
+    "source_ids": [
+      "wrx-2022-spec"
+    ],
+    "verification_status": "official_spec_limited"
+  },
+  {
+    "id": "wrx-2022-us-spt-ratios",
+    "transmission_id": "spt-wrx",
+    "model": "WRX",
+    "market": "US",
+    "model_year": 2022,
+    "trim": "Subaru Performance Transmission (SPT)",
+    "ratio_type": "simulated_manual_mode_ratios",
+    "ratios": [
+      {
+        "gear": "1",
+        "ratio": 3.49
+      },
+      {
+        "gear": "2",
+        "ratio": 2.031
+      },
+      {
+        "gear": "3",
+        "ratio": 1.461
+      },
+      {
+        "gear": "4",
+        "ratio": 1.116
+      },
+      {
+        "gear": "5",
+        "ratio": 0.903
+      },
+      {
+        "gear": "6",
+        "ratio": 0.756
+      },
+      {
+        "gear": "7",
+        "ratio": 0.645
+      },
+      {
+        "gear": "8",
+        "ratio": 0.571
+      },
+      {
+        "gear": "R",
+        "ratio": 3.394
+      }
+    ],
+    "final_drive": 4.444,
+    "transfer_reduction": null,
+    "nominal_awd_split": "45:55",
+    "awd_id": "vtd",
+    "notes": "US-market 2022 WRX factory-listed SPT manual-mode ratios. These are ratio steps presented in manual mode for a CVT, not eight physical fixed gear pairs. Factory sheet lists 4.444 front/rear differential ratio and VTD 45:55 nominal split.",
+    "source_ids": [
+      "wrx-2022-spec"
+    ],
+    "verification_status": "official_spec_limited"
+  },
+  {
+    "id": "wrx-sti-2018-us-6mt-ratios",
+    "transmission_id": "6mt-wrx-sti-2018-us",
+    "model": "WRX STI",
+    "market": "US",
+    "model_year": 2018,
+    "trim": "6-speed manual",
+    "ratio_type": "fixed_gears",
+    "ratios": [
+      {
+        "gear": "1",
+        "ratio": 3.636
+      },
+      {
+        "gear": "2",
+        "ratio": 2.235
+      },
+      {
+        "gear": "3",
+        "ratio": 1.521
+      },
+      {
+        "gear": "4",
+        "ratio": 1.137
+      },
+      {
+        "gear": "5",
+        "ratio": 0.971
+      },
+      {
+        "gear": "6",
+        "ratio": 0.756
+      },
+      {
+        "gear": "R",
+        "ratio": 3.545
+      }
+    ],
+    "final_drive": 3.9,
+    "transfer_reduction": null,
+    "nominal_awd_split": "41:59",
+    "awd_id": "dccd",
+    "notes": "US-market 2018 WRX STI factory specification. The full TY suffix and service interchange identity are not provided by this source. DCCD 41:59 is a nominal planetary center differential split.",
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "verification_status": "official_spec_limited"
+  },
+  {
+    "id": "sti-2016-service-manual-ratios",
+    "transmission_id": "6mt-ty856",
+    "model": "WRX STI",
+    "market": "Service manual specification (2016)",
+    "model_year": 2016,
+    "trim": "2.5L DOHC high-power turbo 6MT",
+    "ratio_type": "fixed_gears",
+    "ratios": [
+      {
+        "gear": "1",
+        "ratio": 3.636
+      },
+      {
+        "gear": "2",
+        "ratio": 2.235
+      },
+      {
+        "gear": "3",
+        "ratio": 1.521
+      },
+      {
+        "gear": "4",
+        "ratio": 1.137
+      },
+      {
+        "gear": "5",
+        "ratio": 0.971
+      },
+      {
+        "gear": "6",
+        "ratio": 0.756
+      },
+      {
+        "gear": "R",
+        "ratio": 3.545
+      }
+    ],
+    "final_drive": 3.9,
+    "transfer_reduction": 1.103,
+    "rear_final_drive": 3.545,
+    "nominal_awd_split": null,
+    "awd_id": "dccd",
+    "notes": "Service manual lists front final reduction 3.900, transfer reduction 1.103 and rear final reduction 3.545. These values are separate stages; do not collapse them into one universal final-drive value. The ratio page does not show a TY suffix.",
+    "source_ids": [
+      "subaru-2016-sti-service-manual"
+    ],
+    "verification_status": "official_spec_limited"
+  }
+]

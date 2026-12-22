@@ -1,0 +1,142 @@
+[
+  {
+    "id": "5mt-viscous",
+    "family": "Manual",
+    "code": "5MT (various TY codes)",
+    "name": "5-speed manual with viscous center LSD",
+    "name_zh": "5 速手动变速箱（粘性耦合中央差速器配置）",
+    "type": "Manual",
+    "drive_system": "Viscous-coupling center differential AWD",
+    "applications": "Selected Subaru manual-transmission AWD models; exact TY code varies",
+    "notes": "Subaru Canada describes manual-transmission AWD models (excluding WRX STI) using viscous-coupling center differential in the referenced overview. Do not infer a single gearset or torque capacity from '5MT'.",
+    "source_ids": [
+      "awd-types-ca"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "6mt-ty856",
+    "family": "Manual",
+    "code": "TY856 (family designation)",
+    "name": "6-speed manual transmission",
+    "name_zh": "6 速手动变速箱（TY856 系列标识）",
+    "type": "Manual",
+    "drive_system": "STI DCCD AWD on specified applications",
+    "applications": "Selected WRX STI applications; suffix and year-specific fitment must be checked",
+    "notes": "TY856 is a transmission family/application designation, not one universal ratio set. Record the complete transmission code suffix and model year before using gear ratios or interchange data.",
+    "source_ids": [
+      "awd-dccd-2018",
+      "subaru-techinfo"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "4eat",
+    "family": "Automatic",
+    "code": "4EAT",
+    "name": "4-speed electronically controlled automatic",
+    "name_zh": "4 速电子控制自动变速箱",
+    "type": "Automatic",
+    "drive_system": "Application-specific electronically controlled AWD",
+    "applications": "Selected 1990s–2000s Subaru models",
+    "notes": "AWD transfer architecture and torque distribution vary by generation/application. Do not assume every 4EAT uses the same center coupling strategy.",
+    "source_ids": [
+      "legacy-first-gen",
+      "awd-types-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "5eat",
+    "family": "Automatic",
+    "code": "5EAT",
+    "name": "5-speed electronically controlled automatic",
+    "name_zh": "5 速电子控制自动变速箱",
+    "type": "Automatic",
+    "drive_system": "VTD on selected applications; verify exact model",
+    "applications": "Selected Legacy / Outback / Tribeca models",
+    "notes": "Some applications use VTD AWD; transmission code and vehicle-specific service data are required to establish exact fitment.",
+    "source_ids": [
+      "awd-types-ca"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "tr580",
+    "family": "CVT",
+    "code": "TR580",
+    "name": "Lineartronic CVT (TR580 family)",
+    "name_zh": "Lineartronic CVT（TR580 系列）",
+    "type": "CVT",
+    "drive_system": "Often paired with Active Torque Split AWD; application-specific",
+    "applications": "Selected FB / FA Subaru models",
+    "notes": "TR580 is a transmission family code. Exact ratios, chain/pulley details, control logic and AWD calibration differ by version and model year.",
+    "source_ids": [
+      "awd-types-ca",
+      "subaru-techinfo"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "tr690",
+    "family": "CVT",
+    "code": "TR690",
+    "name": "High-torque Lineartronic CVT (TR690 family)",
+    "name_zh": "高扭矩 Lineartronic CVT（TR690 系列）",
+    "type": "CVT",
+    "drive_system": "Application-specific AWD; verify model and year",
+    "applications": "Selected higher-torque Subaru applications",
+    "notes": "Do not assign one universal torque limit or ratio set to all TR690 variants; obtain the full transmission identification and service manual.",
+    "source_ids": [
+      "subaru-techinfo"
+    ],
+    "verification_status": "family_reference"
+  },
+  {
+    "id": "spt-wrx",
+    "family": "CVT",
+    "code": "Subaru Performance Transmission (SPT)",
+    "name": "Subaru Performance Transmission",
+    "name_zh": "Subaru Performance Transmission（运动型 CVT）",
+    "type": "CVT",
+    "drive_system": "VTD AWD on WRX SPT application (market/year dependent)",
+    "applications": "2022+ North American WRX automatic-equipped grades (market/year dependent)",
+    "notes": "Subaru describes the WRX SPT as a CVT with an 8-speed manual mode; Subaru Canada identifies VTD as linked to SPT in WRX. Do not equate its simulated steps with a conventional 8-speed gearset.",
+    "source_ids": [
+      "wrx-2022-spec",
+      "awd-types-ca"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "6mt-wrx-vb",
+    "family": "Manual",
+    "code": "6MT (2022 US WRX; exact TY code not listed here)",
+    "name": "6-speed manual transmission",
+    "name_zh": "6 速手动变速箱（2022 北美 WRX 应用）",
+    "type": "Manual",
+    "drive_system": "Viscous-coupling centre differential AWD (system-level association; verify exact build)",
+    "applications": "2022 US-market WRX 6MT",
+    "notes": "The 2022 US WRX specification lists a 6-speed manual. This archive does not claim a complete TY suffix or gear-ratio set. AWD association follows Subaru system-level descriptions for manual-transmission AWD; confirm exact vehicle identification in the factory service/parts data.",
+    "source_ids": [
+      "wrx-2022-spec",
+      "awd-types-ca"
+    ],
+    "verification_status": "official_system_overview"
+  },
+  {
+    "id": "6mt-wrx-sti-2018-us",
+    "family": "Manual",
+    "code": "2018 US WRX STI 6MT (factory specification; TY suffix not stated)",
+    "name": "6-speed manual transmission — 2018 US WRX STI",
+    "name_zh": "6 速手动变速箱 — 2018 北美 WRX STI",
+    "type": "Manual",
+    "drive_system": "DCCD AWD",
+    "applications": "2018 US-market WRX STI",
+    "notes": "Factory specification provides the gear ratios and final drive. The full transmission ID / TY suffix is not stated in this source; do not use this record as an interchange identifier.",
+    "source_ids": [
+      "wrx-sti-2018-spec"
+    ],
+    "verification_status": "official_spec_limited"
+  }
+]

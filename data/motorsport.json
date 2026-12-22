@@ -1,0 +1,76 @@
+[
+  {
+    "id": "wrc-1980-entry",
+    "year": "1980",
+    "series": "WRC",
+    "title": "Subaru makes an early WRC appearance",
+    "title_zh": "Subaru 早期参与 WRC",
+    "description": "Subaru's historical timeline records a Subaru team appearance in the World Rally Championship in 1980. This is distinct from the later factory Impreza-era championship campaign.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "official_timeline"
+  },
+  {
+    "id": "wrc-1990-legacy",
+    "year": "1990",
+    "series": "WRC",
+    "title": "Legacy RS WRC programme",
+    "title_zh": "Legacy RS 参加 WRC",
+    "description": "Subaru's full WRC programme entered a new phase with the Legacy. Subaru Canada records 1990 as the first full year of WRC participation with the Legacy.",
+    "source_ids": [
+      "subaru-history-ca",
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "official_timeline"
+  },
+  {
+    "id": "wrc-1993-first-win",
+    "year": "1993",
+    "series": "WRC",
+    "title": "First WRC victory; transition to Impreza",
+    "title_zh": "取得首场 WRC 胜利并转向 Impreza",
+    "description": "Subaru's timeline records its first WRC win in 1993 and the subsequent transition from Legacy WRC to Impreza WRC.",
+    "source_ids": [
+      "subaru-timeline-ca"
+    ],
+    "verification_status": "official_timeline"
+  },
+  {
+    "id": "wrc-1995-1997",
+    "year": "1995–1997",
+    "series": "WRC",
+    "title": "Three consecutive manufacturers' titles",
+    "title_zh": "连续三年获得制造商冠军",
+    "description": "Subaru Canada records the Subaru World Rally Team's first manufacturers' title in 1995 and three consecutive manufacturers' titles across 1995–1997; Colin McRae won the 1995 drivers' title.",
+    "source_ids": [
+      "subaru-history-ca",
+      "subaru-history-us"
+    ],
+    "verification_status": "official_timeline"
+  },
+  {
+    "id": "wrc-2001-burns",
+    "year": "2001",
+    "series": "WRC",
+    "title": "Richard Burns wins drivers' championship",
+    "title_zh": "Richard Burns 获得车手总冠军",
+    "description": "Subaru's WRC heritage includes the 2001 drivers' title won by Richard Burns. Individual event and car specification details should be linked to season records.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_official_history"
+  },
+  {
+    "id": "wrc-2003-solberg",
+    "year": "2003",
+    "series": "WRC",
+    "title": "Petter Solberg wins drivers' championship",
+    "title_zh": "Petter Solberg 获得车手总冠军",
+    "description": "Petter Solberg won the 2003 WRC drivers' championship with Subaru; this record is a season-level marker, not a technical specification of the rally car.",
+    "source_ids": [
+      "subaru-history-us"
+    ],
+    "verification_status": "secondary_official_history"
+  }
+]

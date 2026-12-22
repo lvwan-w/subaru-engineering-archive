@@ -1,0 +1,130 @@
+[
+  {
+    "id": "gc8a48d-my93-jdm",
+    "applied_model": "GC8A48D",
+    "series": "GC8",
+    "market": "Japan",
+    "model_year": "MY93",
+    "model": "Impreza WRX Sedan",
+    "engine_code": "EJ20GDW1HD",
+    "transmission_code": "TY752VB3AA",
+    "power_ps": 240,
+    "evidence_level": "secondary_reference",
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "notes": "Club reference table lists this exact pairing. Verify plate, production date and current EPC before parts ordering."
+  },
+  {
+    "id": "gc8f4ed-my99-jdm-sti-v5",
+    "applied_model": "GC8F4ED",
+    "series": "GC8",
+    "market": "Japan",
+    "model_year": "MY99",
+    "model": "Impreza WRX STI Version 5",
+    "engine_code": "EJ207DW1PR",
+    "transmission_code": "TY754VBAAA",
+    "power_ps": 280,
+    "evidence_level": "secondary_reference",
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "notes": "Selected MY99 example. The source table shows other RA/Type R/limited models with different suffixes and gearbox identifiers."
+  },
+  {
+    "id": "gc8g4ed-my00-jdm-sti-v6",
+    "applied_model": "GC8G4ED",
+    "series": "GC8",
+    "market": "Japan",
+    "model_year": "MY00",
+    "model": "Impreza WRX STI Version 6",
+    "engine_code": "EJ207DW2PR",
+    "transmission_code": "TY754VBAAA",
+    "power_ps": 280,
+    "evidence_level": "secondary_reference",
+    "source_ids": [
+      "type-ra-applied-model-reference"
+    ],
+    "notes": "Selected MY00 example from community reference. This is not an exhaustive GC8G catalogue."
+  },
+  {
+    "id": "grba5eh-my08-jdm-sti",
+    "applied_model": "GRBA5EH",
+    "series": "GRB",
+    "market": "Japan",
+    "model_year": "MY08",
+    "model": "Impreza WRX STI (Japan model)",
+    "engine_code": null,
+    "transmission_code": null,
+    "power_ps": null,
+    "evidence_level": "official_model_code_only",
+    "source_ids": [
+      "sti-groupn-applied-list"
+    ],
+    "notes": "STI official Group N parts catalogue lists this applied model as a Japanese domestic WRX STI. Engine and transmission suffix are intentionally left blank in this dataset."
+  },
+  {
+    "id": "grbb5lh-my10-jdm-spec-c",
+    "applied_model": "GRBB5LH",
+    "series": "GRB",
+    "market": "Japan",
+    "model_year": "MY10",
+    "model": "Impreza WRX STI spec C",
+    "engine_code": null,
+    "transmission_code": null,
+    "power_ps": null,
+    "evidence_level": "official_model_code_only",
+    "source_ids": [
+      "sti-groupn-applied-list"
+    ],
+    "notes": "STI official Group N parts catalogue lists this JDM applied model. This record establishes model-code existence only, not engine/gearbox suffix."
+  },
+  {
+    "id": "gvbc4vh-my11-jdm-sti",
+    "applied_model": "GVBC4VH",
+    "series": "GVB",
+    "market": "Japan",
+    "model_year": "MY11",
+    "model": "WRX STI 4-door",
+    "engine_code": null,
+    "transmission_code": null,
+    "power_ps": null,
+    "evidence_level": "official_model_code_only",
+    "source_ids": [
+      "sti-groupn-applied-list"
+    ],
+    "notes": "STI official Group N parts catalogue lists this applied model; drivetrain details require the matching parts/service catalogue."
+  },
+  {
+    "id": "vaba4fh-my15-jdm-sti",
+    "applied_model": "VABA4FH",
+    "series": "VAB",
+    "market": "Japan",
+    "model_year": "MY15",
+    "model": "WRX STI",
+    "engine_code": null,
+    "transmission_code": null,
+    "power_ps": null,
+    "evidence_level": "official_model_code_only",
+    "source_ids": [
+      "sti-groupn-applied-list"
+    ],
+    "notes": "STI official Group N catalogue lists V2015MY WRX STI VABA4FH. Separate official S207 press release identifies S207 as CBA-VAB with EJ20, but does not establish this applied-model row's engine suffix."
+  },
+  {
+    "id": "s207-cba-vab-2015-jdm",
+    "applied_model": "CBA-VAB (type designation)",
+    "series": "VAB",
+    "market": "Japan",
+    "model_year": "2015",
+    "model": "WRX STI S207",
+    "engine_code": "EJ20 (official engine designation)",
+    "transmission_code": "6MT",
+    "power_ps": 328,
+    "evidence_level": "official_specification",
+    "source_ids": [
+      "subaru-s207-2015"
+    ],
+    "notes": "This is the official vehicle type designation, not a seven-character applied model code. Keep it separate from VABA4FH."
+  }
+]
