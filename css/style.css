@@ -85,3 +85,139 @@ body {
   .domain-title { font-size: 15px !important; }
   .domain-desc { font-size: 13px !important; }
 }
+
+/* === Subaru 555 WRC 经典拉力蓝黄主题补丁 === */
+:root {
+  /* 1. 经典拉力深蓝底色（模拟车身 555 Rally Blue 暗部与中调） */
+  --bg: #041638 !important;        /* 深拉力蓝主背景 */
+  --panel: #082356 !important;     /* 拉力蓝卡片底色 */
+  --panel2: #0c2f70 !important;    /* 亮一级的拉力蓝输入/表头底色 */
+  --line: #1c4796 !important;      /* 拉力蓝边框线 */
+
+  /* 2. 文字与经典 555 荧光黄/冠军金点缀 */
+  --text: #f4f7fc !important;      /* 纯净亮白主文字 */
+  --muted: #a6bee6 !important;     /* 浅冰蓝辅助说明文字 */
+  --blue: #0057b8 !important;      /* 标准 Subaru 拉力蓝主色 */
+  --cyan: #ffd100 !important;      /* 555 标志性亮黄（替换原青色高亮） */
+  --gold: #ffdf33 !important;      /* 冠军奖杯亮金 */
+  --shadow: 0 18px 55px rgba(2, 10, 30, 0.45) !important;
+}
+
+/* 3. 页面背景与顶部导航栏拉力蓝质感 */
+body {
+  background: radial-gradient(ellipse at 85% -10%, rgba(0, 87, 184, 0.45), transparent 45%), var(--bg) !important;
+}
+.site-header {
+  background: rgba(4, 22, 56, 0.94) !important;
+  border-bottom: 1px solid #1d4ca1 !important;
+}
+
+/* 4. 顶部 Logo 图标与导航选中态（蓝底黄字 / 黄框点缀） */
+.brand-mark {
+  background: linear-gradient(135deg, #00449e, #0066cc) !important;
+  border: 2px solid #ffd100 !important;
+  color: #ffd100 !important;
+  box-shadow: 0 6px 20px rgba(255, 209, 0, 0.25) !important;
+}
+.nav-btn.active {
+  background: #ffd100 !important;
+  color: #041638 !important;
+  font-weight: 800 !important;
+  border-color: #ffd100 !important;
+}
+.version-pill, .language-toggle {
+  background: #082356 !important;
+  border-color: #2657b0 !important;
+}
+
+/* 5. 首页 Hero 主视觉卡片（还原车身拉花层次） */
+.hero {
+  border: 1px solid #2b62c4 !important;
+  background: linear-gradient(120deg, rgba(0, 68, 158, 0.92), rgba(6, 28, 72, 0.97) 68%) !important;
+}
+.hero:after {
+  color: rgba(255, 209, 0, 0.06) !important; /* 背景巨大 SUBARU 水印带一点金黄光晕 */
+}
+.hero-aside {
+  border-left-color: #2556ad !important;
+}
+.hero-stat strong {
+  color: #ffd100 !important; /* 统计大数字改为 555 亮黄 */
+}
+.hero-note {
+  border-top-color: #2556ad !important;
+}
+
+/* 6. 搜索框、功能卡片与悬停黄边效果 */
+.search-panel, .domain-card, .record-card, .source-card, .tool-panel {
+  background: linear-gradient(145deg, #09265c, #061b45) !important;
+  border-color: #1c4796 !important;
+}
+.domain-card:hover, .record-card:hover, .search-result:hover {
+  border-color: #ffd100 !important; /* 鼠标悬停时亮起 555 黄色边框 */
+  background: linear-gradient(145deg, #0d3275, #082254) !important;
+}
+.domain-icon {
+  background: rgba(255, 209, 0, 0.14) !important;
+  color: #ffd100 !important;
+  border: 1px solid rgba(255, 209, 0, 0.35) !important;
+}
+.domain-count, .tool-kicker, .compare-table th {
+  color: #ffd100 !important;
+}
+
+/* 7. 输入框、查询按钮与结果卡片 */
+.search-control, .toolbar input, .toolbar select, .tool-panel input, .tool-panel select, .matrix-controls select, .decoder-hit, .trace-node, .search-result {
+  background: #041433 !important;
+  border-color: #2352a8 !important;
+}
+.primary-btn {
+  background: #ffd100 !important;
+  border-color: #ffd100 !important;
+  color: #041638 !important;
+  font-weight: 800 !important;
+}
+.primary-btn:hover {
+  background: #ffe047 !important;
+}
+.detail-sources a {
+  border-color: rgba(255, 209, 0, 0.4) !important;
+}
+.detail-sources a:hover {
+  background: rgba(255, 209, 0, 0.12) !important;
+}
+
+/* 8. AWD 扭矩分配模拟器进度条（前轴拉力蓝 vs 后轴 555 亮黄） */
+.split-display strong {
+  color: #ffd100 !important;
+}
+.split-bar span:first-child {
+  background: #1c75e8 !important;
+}
+.split-bar span:last-child {
+  background: #ffd100 !important;
+}
+
+/* === 去掉外框，直接展示纯六连星车标 === */
+.brand-mark {
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+.brand-mark svg {
+  width: 56px;
+  height: 36px;
+  display: block;
+}
+
+/* === 适配 SWRT 彗星六连星宽幅车标 === */
+.brand-mark svg {
+  width: 96px !important;
+  height: 42px !important;
+  display: block;
+}
